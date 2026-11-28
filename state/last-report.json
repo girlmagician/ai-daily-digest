@@ -1,27 +1,27 @@
 {
-  "generated_at_utc": "2026-11-27T23:41:15.554943+00:00",
+  "generated_at_utc": "2026-11-28T23:38:14.841269+00:00",
   "window_hours": 48,
   "sources_total": 82,
-  "sources_ok": 80,
-  "sources_failed": 2,
-  "raw_items": 815,
-  "contentless_dropped": 1,
-  "clustered_items": 725,
-  "already_published": 24,
-  "candidate_items": 701,
-  "papers_pool_size": 550,
-  "papers_with_signal": 76,
+  "sources_ok": 79,
+  "sources_failed": 3,
+  "raw_items": 174,
+  "contentless_dropped": 0,
+  "clustered_items": 157,
+  "already_published": 27,
+  "candidate_items": 130,
+  "papers_pool_size": 19,
+  "papers_with_signal": 19,
   "papers_selected": 3,
   "hf_papers": {
-    "matched": 29,
-    "added": 53,
-    "papers": 78,
+    "matched": 0,
+    "added": 21,
+    "papers": 21,
     "error": ""
   },
   "hn": {
-    "stories": 175,
-    "matched": 1,
-    "added": 34,
+    "stories": 186,
+    "matched": 0,
+    "added": 40,
     "stale_titles": 0,
     "error": ""
   },
@@ -168,8 +168,8 @@
       "status": "ok",
       "error": "",
       "entries": 919,
-      "in_window": 4,
-      "kept": 4
+      "in_window": 1,
+      "kept": 1
     },
     {
       "name": "NVIDIA Blog",
@@ -179,7 +179,7 @@
       "status": "ok",
       "error": "",
       "entries": 18,
-      "in_window": 1,
+      "in_window": 0,
       "kept": 0
     },
     {
@@ -190,8 +190,8 @@
       "status": "ok",
       "error": "",
       "entries": 30,
-      "in_window": 3,
-      "kept": 3
+      "in_window": 4,
+      "kept": 4
     },
     {
       "name": "Import AI",
@@ -234,8 +234,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 2,
-      "kept": 2
+      "in_window": 1,
+      "kept": 1
     },
     {
       "name": "Ben's Bites",
@@ -289,7 +289,7 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 0,
+      "in_window": 1,
       "kept": 0
     },
     {
@@ -311,8 +311,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 2,
-      "kept": 2
+      "in_window": 3,
+      "kept": 3
     },
     {
       "name": "The Verge AI",
@@ -344,8 +344,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 6,
-      "kept": 4
+      "in_window": 8,
+      "kept": 7
     },
     {
       "name": "Bloomberg Technology",
@@ -354,9 +354,9 @@
       "cat": "media",
       "status": "ok",
       "error": "",
-      "entries": 20,
-      "in_window": 20,
-      "kept": 10
+      "entries": 4,
+      "in_window": 4,
+      "kept": 1
     },
     {
       "name": "FT 人工智慧",
@@ -366,31 +366,30 @@
       "status": "ok",
       "error": "",
       "entries": 25,
-      "in_window": 13,
-      "kept": 12,
-      "capped": 1
+      "in_window": 11,
+      "kept": 11
     },
     {
       "name": "arXiv cs.AI",
       "url": "https://rss.arxiv.org/rss/cs.AI",
       "lang": "en",
       "cat": "paper",
-      "status": "ok",
-      "error": "",
-      "entries": 398,
-      "in_window": 398,
-      "kept": 398
+      "status": "fail",
+      "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: 解析不到項目",
+      "entries": 0,
+      "in_window": 0,
+      "kept": 0
     },
     {
       "name": "arXiv cs.CL",
       "url": "https://rss.arxiv.org/rss/cs.CL",
       "lang": "en",
       "cat": "paper",
-      "status": "ok",
-      "error": "",
-      "entries": 177,
-      "in_window": 177,
-      "kept": 177
+      "status": "fail",
+      "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: 解析不到項目",
+      "entries": 0,
+      "in_window": 0,
+      "kept": 0
     },
     {
       "name": "arXiv cs.LG",
@@ -477,8 +476,8 @@
       "status": "ok",
       "error": "",
       "entries": 50,
-      "in_window": 13,
-      "kept": 3
+      "in_window": 7,
+      "kept": 2
     },
     {
       "name": "SecurityWeek AI",
@@ -499,7 +498,7 @@
       "status": "ok",
       "error": "",
       "entries": 50,
-      "in_window": 3,
+      "in_window": 2,
       "kept": 1
     },
     {
@@ -510,8 +509,8 @@
       "status": "ok",
       "error": "",
       "entries": 50,
-      "in_window": 9,
-      "kept": 2
+      "in_window": 2,
+      "kept": 1
     },
     {
       "name": "Infosecurity Magazine",
@@ -521,8 +520,8 @@
       "status": "ok",
       "error": "",
       "entries": 250,
-      "in_window": 9,
-      "kept": 4
+      "in_window": 3,
+      "kept": 1
     },
     {
       "name": "Help Net Security",
@@ -532,7 +531,7 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 10,
+      "in_window": 7,
       "kept": 4
     },
     {
@@ -543,8 +542,8 @@
       "status": "ok",
       "error": "",
       "entries": 30,
-      "in_window": 30,
-      "kept": 10
+      "in_window": 22,
+      "kept": 9
     },
     {
       "name": "Unit 42",
@@ -565,8 +564,8 @@
       "status": "ok",
       "error": "",
       "entries": 733,
-      "in_window": 2,
-      "kept": 2
+      "in_window": 0,
+      "kept": 0
     },
     {
       "name": "Trail of Bits",
@@ -609,9 +608,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 18,
-      "kept": 12,
-      "capped": 6
+      "in_window": 4,
+      "kept": 4
     },
     {
       "name": "Qiita AI タグ",
@@ -633,7 +631,7 @@
       "error": "",
       "entries": 30,
       "in_window": 30,
-      "kept": 10
+      "kept": 7
     },
     {
       "name": "ASCII.jp",
@@ -644,7 +642,7 @@
       "error": "",
       "entries": 30,
       "in_window": 30,
-      "kept": 2
+      "kept": 1
     },
     {
       "name": "Nikkei xTECH",
@@ -654,8 +652,8 @@
       "status": "ok",
       "error": "",
       "entries": 100,
-      "in_window": 33,
-      "kept": 7
+      "in_window": 0,
+      "kept": 0
     },
     {
       "name": "量子位 QbitAI",
@@ -676,8 +674,8 @@
       "status": "ok",
       "error": "",
       "entries": 30,
-      "in_window": 30,
-      "kept": 11
+      "in_window": 26,
+      "kept": 10
     },
     {
       "name": "APPSO (愛範兒)",
@@ -688,7 +686,7 @@
       "error": "",
       "entries": 20,
       "in_window": 20,
-      "kept": 11
+      "kept": 10
     },
     {
       "name": "GamesIndustry.biz",
@@ -698,7 +696,7 @@
       "status": "ok",
       "error": "",
       "entries": 100,
-      "in_window": 11,
+      "in_window": 6,
       "kept": 0
     },
     {
@@ -720,7 +718,7 @@
       "status": "ok",
       "error": "",
       "entries": 50,
-      "in_window": 0,
+      "in_window": 1,
       "kept": 0
     },
     {
@@ -742,8 +740,8 @@
       "status": "ok",
       "error": "",
       "entries": 100,
-      "in_window": 100,
-      "kept": 1
+      "in_window": 61,
+      "kept": 0
     },
     {
       "name": "電ファミニコゲーマー",
@@ -764,7 +762,7 @@
       "status": "ok",
       "error": "",
       "entries": 30,
-      "in_window": 3,
+      "in_window": 0,
       "kept": 0
     },
     {
@@ -783,9 +781,9 @@
       "url": "https://naavik.co/feed/",
       "lang": "en",
       "cat": "game",
-      "status": "fail",
-      "error": "naavik.co: HTTP 415",
-      "entries": 0,
+      "status": "ok",
+      "error": "",
+      "entries": 10,
       "in_window": 0,
       "kept": 0
     },
@@ -808,7 +806,7 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 4,
+      "in_window": 2,
       "kept": 0
     },
     {
@@ -819,8 +817,8 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 10,
-      "kept": 2
+      "in_window": 3,
+      "kept": 0
     },
     {
       "name": "PocketGamer.biz",
@@ -830,8 +828,8 @@
       "status": "ok",
       "error": "",
       "entries": 50,
-      "in_window": 13,
-      "kept": 1
+      "in_window": 5,
+      "kept": 0
     },
     {
       "name": "Game World Observer",
@@ -841,7 +839,7 @@
       "status": "ok",
       "error": "",
       "entries": 100,
-      "in_window": 2,
+      "in_window": 1,
       "kept": 0
     },
     {
@@ -852,8 +850,8 @@
       "status": "ok",
       "error": "",
       "entries": 30,
-      "in_window": 17,
-      "kept": 1
+      "in_window": 11,
+      "kept": 0
     },
     {
       "name": "GameDiscoverCo",
@@ -874,8 +872,8 @@
       "status": "ok",
       "error": "",
       "entries": 100,
-      "in_window": 9,
-      "kept": 0
+      "in_window": 12,
+      "kept": 2
     },
     {
       "name": "SBC News",
@@ -885,7 +883,7 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 10,
+      "in_window": 7,
       "kept": 0
     },
     {
@@ -896,7 +894,7 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 10,
+      "in_window": 9,
       "kept": 1
     },
     {
@@ -935,8 +933,8 @@
   ],
   "failures": [
     {
-      "name": "arXiv cs.LG",
-      "url": "https://rss.arxiv.org/rss/cs.LG",
+      "name": "arXiv cs.AI",
+      "url": "https://rss.arxiv.org/rss/cs.AI",
       "lang": "en",
       "cat": "paper",
       "status": "fail",
@@ -946,12 +944,23 @@
       "kept": 0
     },
     {
-      "name": "Naavik",
-      "url": "https://naavik.co/feed/",
+      "name": "arXiv cs.CL",
+      "url": "https://rss.arxiv.org/rss/cs.CL",
       "lang": "en",
-      "cat": "game",
+      "cat": "paper",
       "status": "fail",
-      "error": "naavik.co: HTTP 415",
+      "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: 解析不到項目",
+      "entries": 0,
+      "in_window": 0,
+      "kept": 0
+    },
+    {
+      "name": "arXiv cs.LG",
+      "url": "https://rss.arxiv.org/rss/cs.LG",
+      "lang": "en",
+      "cat": "paper",
+      "status": "fail",
+      "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: 解析不到項目",
       "entries": 0,
       "in_window": 0,
       "kept": 0
