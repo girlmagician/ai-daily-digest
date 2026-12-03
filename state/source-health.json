@@ -1,1 +1,9 @@
-{}
+{
+  "量子位 QbitAI": {
+    "streak": 1,
+    "since": "2026-12-04",
+    "last_date": "2026-12-04",
+    "error": "www.qbitai.com: ConnectTimeout",
+    "url": "https://www.qbitai.com/feed"
+  }
+}
