@@ -1,1 +1,23 @@
-{}
+{
+  "arXiv cs.AI": {
+    "streak": 1,
+    "since": "2026-12-06",
+    "last_date": "2026-12-06",
+    "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: 解析不到項目",
+    "url": "https://rss.arxiv.org/rss/cs.AI"
+  },
+  "arXiv cs.CL": {
+    "streak": 1,
+    "since": "2026-12-06",
+    "last_date": "2026-12-06",
+    "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: 解析不到項目",
+    "url": "https://rss.arxiv.org/rss/cs.CL"
+  },
+  "arXiv cs.LG": {
+    "streak": 1,
+    "since": "2026-12-06",
+    "last_date": "2026-12-06",
+    "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: 解析不到項目",
+    "url": "https://rss.arxiv.org/rss/cs.LG"
+  }
+}
