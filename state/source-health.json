@@ -1,30 +1,9 @@
 {
-  "arXiv cs.AI": {
-    "streak": 2,
-    "since": "2026-12-06",
-    "last_date": "2026-12-07",
-    "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: 解析不到項目",
-    "url": "https://rss.arxiv.org/rss/cs.AI"
-  },
-  "arXiv cs.CL": {
-    "streak": 2,
-    "since": "2026-12-06",
-    "last_date": "2026-12-07",
-    "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: HTTP 403",
-    "url": "https://rss.arxiv.org/rss/cs.CL"
-  },
-  "arXiv cs.LG": {
-    "streak": 2,
-    "since": "2026-12-06",
-    "last_date": "2026-12-07",
-    "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: 解析不到項目",
-    "url": "https://rss.arxiv.org/rss/cs.LG"
-  },
-  "Inside Asian Gaming": {
+  "遊戲陀螺": {
     "streak": 1,
-    "since": "2026-12-07",
-    "last_date": "2026-12-07",
-    "error": "www.asgam.com: ReadTimeout",
-    "url": "https://www.asgam.com/feed/"
+    "since": "2026-12-08",
+    "last_date": "2026-12-08",
+    "error": "www.youxituoluo.com: ConnectTimeout",
+    "url": "https://www.youxituoluo.com/feed"
   }
 }
