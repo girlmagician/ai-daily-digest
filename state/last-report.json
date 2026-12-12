@@ -1,32 +1,32 @@
 {
-  "generated_at_utc": "2026-12-11T16:21:20.298514+00:00",
+  "generated_at_utc": "2026-12-12T18:18:45.991350+00:00",
   "window_hours": 48,
   "sources_total": 82,
-  "sources_ok": 82,
-  "sources_failed": 0,
-  "raw_items": 1313,
-  "contentless_dropped": 1,
-  "clustered_items": 1090,
-  "already_published": 31,
-  "candidate_items": 1059,
-  "papers_pool_size": 796,
-  "papers_with_signal": 95,
+  "sources_ok": 80,
+  "sources_failed": 2,
+  "raw_items": 674,
+  "contentless_dropped": 2,
+  "clustered_items": 668,
+  "already_published": 29,
+  "candidate_items": 639,
+  "papers_pool_size": 439,
+  "papers_with_signal": 45,
   "papers_selected": 3,
   "hf_papers": {
-    "matched": 18,
-    "added": 83,
-    "papers": 96,
+    "matched": 9,
+    "added": 39,
+    "papers": 48,
     "error": ""
   },
   "hn": {
-    "stories": 219,
-    "matched": 9,
-    "added": 51,
+    "stories": 210,
+    "matched": 3,
+    "added": 43,
     "stale_titles": 0,
     "error": ""
   },
-  "time_clamped": 3,
-  "time_estimated": 2,
+  "time_clamped": 0,
+  "time_estimated": 0,
   "per_source": [
     {
       "name": "OpenAI News",
@@ -35,9 +35,9 @@
       "cat": "vendor",
       "status": "ok",
       "error": "",
-      "entries": 1457,
-      "in_window": 5,
-      "kept": 5
+      "entries": 1459,
+      "in_window": 2,
+      "kept": 2
     },
     {
       "name": "Claude Blog",
@@ -46,9 +46,9 @@
       "cat": "vendor",
       "status": "ok",
       "error": "",
-      "entries": 49,
-      "in_window": 4,
-      "kept": 4
+      "entries": 50,
+      "in_window": 1,
+      "kept": 1
     },
     {
       "name": "Google DeepMind Blog",
@@ -58,8 +58,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 3,
-      "kept": 3
+      "in_window": 0,
+      "kept": 0
     },
     {
       "name": "Google Models & Research",
@@ -69,8 +69,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 5,
-      "kept": 5
+      "in_window": 0,
+      "kept": 0
     },
     {
       "name": "Google AI Blog",
@@ -80,8 +80,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 6,
-      "kept": 6
+      "in_window": 0,
+      "kept": 0
     },
     {
       "name": "Google Developers Blog",
@@ -91,8 +91,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 2,
-      "kept": 2
+      "in_window": 0,
+      "kept": 0
     },
     {
       "name": "Google Research Blog",
@@ -102,8 +102,8 @@
       "status": "ok",
       "error": "",
       "entries": 100,
-      "in_window": 0,
-      "kept": 0
+      "in_window": 1,
+      "kept": 1
     },
     {
       "name": "Microsoft Source AI",
@@ -157,8 +157,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 11,
-      "kept": 11
+      "in_window": 6,
+      "kept": 6
     },
     {
       "name": "Hugging Face Blog",
@@ -168,8 +168,8 @@
       "status": "ok",
       "error": "",
       "entries": 937,
-      "in_window": 10,
-      "kept": 10
+      "in_window": 3,
+      "kept": 3
     },
     {
       "name": "NVIDIA Blog",
@@ -179,8 +179,8 @@
       "status": "ok",
       "error": "",
       "entries": 18,
-      "in_window": 1,
-      "kept": 1
+      "in_window": 0,
+      "kept": 0
     },
     {
       "name": "Simon Willison",
@@ -190,8 +190,8 @@
       "status": "ok",
       "error": "",
       "entries": 30,
-      "in_window": 8,
-      "kept": 8
+      "in_window": 6,
+      "kept": 6
     },
     {
       "name": "Import AI",
@@ -234,8 +234,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 2,
-      "kept": 2
+      "in_window": 1,
+      "kept": 1
     },
     {
       "name": "Ben's Bites",
@@ -256,8 +256,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 2,
-      "kept": 2
+      "in_window": 1,
+      "kept": 1
     },
     {
       "name": "Ahead of AI",
@@ -267,8 +267,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 0,
-      "kept": 0
+      "in_window": 1,
+      "kept": 1
     },
     {
       "name": "Platformer",
@@ -300,8 +300,8 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 0,
-      "kept": 0
+      "in_window": 1,
+      "kept": 1
     },
     {
       "name": "TechCrunch AI",
@@ -311,9 +311,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 20,
-      "kept": 12,
-      "capped": 8
+      "in_window": 12,
+      "kept": 12
     },
     {
       "name": "The Verge AI",
@@ -334,8 +333,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 3,
-      "kept": 3
+      "in_window": 1,
+      "kept": 1
     },
     {
       "name": "The Information",
@@ -345,8 +344,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 20,
-      "kept": 11
+      "in_window": 16,
+      "kept": 9
     },
     {
       "name": "Bloomberg Technology",
@@ -357,7 +356,7 @@
       "error": "",
       "entries": 20,
       "in_window": 20,
-      "kept": 8
+      "kept": 9
     },
     {
       "name": "FT 人工智慧",
@@ -367,9 +366,9 @@
       "status": "ok",
       "error": "",
       "entries": 25,
-      "in_window": 25,
+      "in_window": 17,
       "kept": 12,
-      "capped": 13
+      "capped": 5
     },
     {
       "name": "arXiv cs.AI",
@@ -387,22 +386,22 @@
       "url": "https://rss.arxiv.org/rss/cs.CL",
       "lang": "en",
       "cat": "paper",
-      "status": "ok",
-      "error": "",
-      "entries": 155,
-      "in_window": 155,
-      "kept": 155
+      "status": "fail",
+      "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: HTTP 403",
+      "entries": 0,
+      "in_window": 0,
+      "kept": 0
     },
     {
       "name": "arXiv cs.LG",
       "url": "https://rss.arxiv.org/rss/cs.LG",
       "lang": "en",
       "cat": "paper",
-      "status": "ok",
-      "error": "",
-      "entries": 363,
-      "in_window": 363,
-      "kept": 363
+      "status": "fail",
+      "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: HTTP 403",
+      "entries": 0,
+      "in_window": 0,
+      "kept": 0
     },
     {
       "name": "llama.cpp releases",
@@ -412,8 +411,8 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 10,
-      "kept": 10
+      "in_window": 4,
+      "kept": 4
     },
     {
       "name": "vLLM releases",
@@ -456,9 +455,9 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 3,
+      "in_window": 5,
       "kept": 2,
-      "capped": 1
+      "capped": 3
     },
     {
       "name": "GitHub Blog",
@@ -468,8 +467,8 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 4,
-      "kept": 2
+      "in_window": 1,
+      "kept": 0
     },
     {
       "name": "The Hacker News",
@@ -479,8 +478,8 @@
       "status": "ok",
       "error": "",
       "entries": 50,
-      "in_window": 22,
-      "kept": 4
+      "in_window": 15,
+      "kept": 3
     },
     {
       "name": "SecurityWeek AI",
@@ -490,8 +489,8 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 2,
-      "kept": 2
+      "in_window": 1,
+      "kept": 1
     },
     {
       "name": "Dark Reading",
@@ -501,8 +500,8 @@
       "status": "ok",
       "error": "",
       "entries": 50,
-      "in_window": 8,
-      "kept": 2
+      "in_window": 6,
+      "kept": 1
     },
     {
       "name": "The Register Security",
@@ -512,8 +511,8 @@
       "status": "ok",
       "error": "",
       "entries": 50,
-      "in_window": 10,
-      "kept": 4
+      "in_window": 6,
+      "kept": 2
     },
     {
       "name": "Infosecurity Magazine",
@@ -523,7 +522,7 @@
       "status": "ok",
       "error": "",
       "entries": 250,
-      "in_window": 9,
+      "in_window": 3,
       "kept": 1
     },
     {
@@ -545,8 +544,8 @@
       "status": "ok",
       "error": "",
       "entries": 30,
-      "in_window": 30,
-      "kept": 12
+      "in_window": 23,
+      "kept": 11
     },
     {
       "name": "Unit 42",
@@ -556,8 +555,8 @@
       "status": "ok",
       "error": "",
       "entries": 15,
-      "in_window": 2,
-      "kept": 1
+      "in_window": 1,
+      "kept": 0
     },
     {
       "name": "Wiz Blog",
@@ -566,9 +565,9 @@
       "cat": "security",
       "status": "ok",
       "error": "",
-      "entries": 748,
+      "entries": 749,
       "in_window": 2,
-      "kept": 1
+      "kept": 0
     },
     {
       "name": "Trail of Bits",
@@ -578,8 +577,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 1,
-      "kept": 1
+      "in_window": 0,
+      "kept": 0
     },
     {
       "name": "Embrace The Red",
@@ -611,9 +610,9 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 20,
+      "in_window": 17,
       "kept": 12,
-      "capped": 8
+      "capped": 5
     },
     {
       "name": "Qiita AI タグ",
@@ -656,9 +655,8 @@
       "status": "ok",
       "error": "",
       "entries": 100,
-      "in_window": 100,
-      "kept": 12,
-      "capped": 10
+      "in_window": 28,
+      "kept": 5
     },
     {
       "name": "量子位 QbitAI",
@@ -668,8 +666,8 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 8,
-      "kept": 8
+      "in_window": 10,
+      "kept": 10
     },
     {
       "name": "iThome",
@@ -681,7 +679,7 @@
       "entries": 30,
       "in_window": 30,
       "kept": 12,
-      "capped": 3
+      "capped": 2
     },
     {
       "name": "APPSO (愛範兒)",
@@ -691,8 +689,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 14,
-      "kept": 11
+      "in_window": 9,
+      "kept": 7
     },
     {
       "name": "GamesIndustry.biz",
@@ -702,8 +700,8 @@
       "status": "ok",
       "error": "",
       "entries": 100,
-      "in_window": 12,
-      "kept": 1
+      "in_window": 7,
+      "kept": 0
     },
     {
       "name": "Game Developer",
@@ -724,8 +722,8 @@
       "status": "ok",
       "error": "",
       "entries": 50,
-      "in_window": 1,
-      "kept": 0
+      "in_window": 2,
+      "kept": 1
     },
     {
       "name": "Unreal Engine",
@@ -735,7 +733,7 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 4,
+      "in_window": 0,
       "kept": 0
     },
     {
@@ -758,7 +756,7 @@
       "error": "",
       "entries": 50,
       "in_window": 50,
-      "kept": 0
+      "kept": 1
     },
     {
       "name": "遊戲陀螺",
@@ -768,8 +766,8 @@
       "status": "ok",
       "error": "",
       "entries": 30,
-      "in_window": 7,
-      "kept": 3
+      "in_window": 3,
+      "kept": 1
     },
     {
       "name": "AI and Games",
@@ -779,8 +777,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 1,
-      "kept": 1
+      "in_window": 0,
+      "kept": 0
     },
     {
       "name": "Naavik",
@@ -812,7 +810,7 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 5,
+      "in_window": 2,
       "kept": 0
     },
     {
@@ -824,7 +822,7 @@
       "error": "",
       "entries": 10,
       "in_window": 10,
-      "kept": 0
+      "kept": 1
     },
     {
       "name": "PocketGamer.biz",
@@ -834,7 +832,7 @@
       "status": "ok",
       "error": "",
       "entries": 50,
-      "in_window": 16,
+      "in_window": 11,
       "kept": 4
     },
     {
@@ -845,7 +843,7 @@
       "status": "ok",
       "error": "",
       "entries": 100,
-      "in_window": 3,
+      "in_window": 1,
       "kept": 0
     },
     {
@@ -856,8 +854,8 @@
       "status": "ok",
       "error": "",
       "entries": 30,
-      "in_window": 22,
-      "kept": 1
+      "in_window": 15,
+      "kept": 0
     },
     {
       "name": "GameDiscoverCo",
@@ -867,8 +865,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 0,
-      "kept": 0
+      "in_window": 1,
+      "kept": 1
     },
     {
       "name": "iGaming Business",
@@ -878,7 +876,7 @@
       "status": "ok",
       "error": "",
       "entries": 100,
-      "in_window": 12,
+      "in_window": 14,
       "kept": 0
     },
     {
@@ -889,7 +887,7 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 10,
+      "in_window": 9,
       "kept": 1
     },
     {
@@ -900,7 +898,7 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 10,
+      "in_window": 8,
       "kept": 0
     },
     {
@@ -931,11 +929,34 @@
       "lang": "en",
       "cat": "vendor",
       "status": "ok",
-      "error": "",
+      "error": "有文章但都不在時間窗內",
       "entries": 15,
-      "in_window": 2,
-      "kept": 2
+      "in_window": 0,
+      "kept": 0
     }
   ],
-  "failures": []
+  "failures": [
+    {
+      "name": "arXiv cs.CL",
+      "url": "https://rss.arxiv.org/rss/cs.CL",
+      "lang": "en",
+      "cat": "paper",
+      "status": "fail",
+      "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: HTTP 403",
+      "entries": 0,
+      "in_window": 0,
+      "kept": 0
+    },
+    {
+      "name": "arXiv cs.LG",
+      "url": "https://rss.arxiv.org/rss/cs.LG",
+      "lang": "en",
+      "cat": "paper",
+      "status": "fail",
+      "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: HTTP 403",
+      "entries": 0,
+      "in_window": 0,
+      "kept": 0
+    }
+  ]
 }

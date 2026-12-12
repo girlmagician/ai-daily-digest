@@ -1,1 +1,16 @@
-{}
+{
+  "arXiv cs.CL": {
+    "streak": 1,
+    "since": "2026-12-13",
+    "last_date": "2026-12-13",
+    "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: HTTP 403",
+    "url": "https://rss.arxiv.org/rss/cs.CL"
+  },
+  "arXiv cs.LG": {
+    "streak": 1,
+    "since": "2026-12-13",
+    "last_date": "2026-12-13",
+    "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: HTTP 403",
+    "url": "https://rss.arxiv.org/rss/cs.LG"
+  }
+}
