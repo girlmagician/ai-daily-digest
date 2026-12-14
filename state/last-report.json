@@ -1,31 +1,31 @@
 {
-  "generated_at_utc": "2026-12-14T05:47:10.418316+00:00",
+  "generated_at_utc": "2026-12-14T23:41:16.457509+00:00",
   "window_hours": 48,
   "sources_total": 82,
   "sources_ok": 81,
   "sources_failed": 1,
-  "raw_items": 1044,
-  "contentless_dropped": 7,
-  "clustered_items": 844,
-  "already_published": 7,
-  "candidate_items": 837,
-  "papers_pool_size": 708,
-  "papers_with_signal": 14,
+  "raw_items": 1155,
+  "contentless_dropped": 4,
+  "clustered_items": 953,
+  "already_published": 31,
+  "candidate_items": 922,
+  "papers_pool_size": 727,
+  "papers_with_signal": 40,
   "papers_selected": 3,
   "hf_papers": {
-    "matched": 5,
-    "added": 10,
-    "papers": 14,
+    "matched": 17,
+    "added": 32,
+    "papers": 43,
     "error": ""
   },
   "hn": {
-    "stories": 194,
-    "matched": 0,
-    "added": 38,
+    "stories": 223,
+    "matched": 2,
+    "added": 46,
     "stale_titles": 0,
     "error": ""
   },
-  "time_clamped": 15,
+  "time_clamped": 3,
   "time_estimated": 0,
   "per_source": [
     {
@@ -35,9 +35,9 @@
       "cat": "vendor",
       "status": "ok",
       "error": "",
-      "entries": 1459,
-      "in_window": 0,
-      "kept": 0
+      "entries": 1464,
+      "in_window": 5,
+      "kept": 5
     },
     {
       "name": "Claude Blog",
@@ -46,7 +46,7 @@
       "cat": "vendor",
       "status": "ok",
       "error": "",
-      "entries": 50,
+      "entries": 46,
       "in_window": 0,
       "kept": 0
     },
@@ -110,9 +110,9 @@
       "url": "https://news.microsoft.com/source/topics/ai/feed/",
       "lang": "en",
       "cat": "vendor",
-      "status": "fail",
-      "error": "news.microsoft.com: TooManyRedirects",
-      "entries": 0,
+      "status": "ok",
+      "error": "",
+      "entries": 10,
       "in_window": 0,
       "kept": 0
     },
@@ -146,8 +146,8 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 0,
-      "kept": 0
+      "in_window": 1,
+      "kept": 1
     },
     {
       "name": "AWS Machine Learning",
@@ -157,8 +157,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 0,
-      "kept": 0
+      "in_window": 2,
+      "kept": 2
     },
     {
       "name": "Hugging Face Blog",
@@ -168,8 +168,8 @@
       "status": "ok",
       "error": "",
       "entries": 937,
-      "in_window": 0,
-      "kept": 0
+      "in_window": 1,
+      "kept": 1
     },
     {
       "name": "NVIDIA Blog",
@@ -179,8 +179,8 @@
       "status": "ok",
       "error": "",
       "entries": 18,
-      "in_window": 0,
-      "kept": 0
+      "in_window": 1,
+      "kept": 1
     },
     {
       "name": "Simon Willison",
@@ -223,8 +223,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 0,
-      "kept": 0
+      "in_window": 1,
+      "kept": 1
     },
     {
       "name": "TLDR AI",
@@ -234,8 +234,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 0,
-      "kept": 0
+      "in_window": 1,
+      "kept": 1
     },
     {
       "name": "Ben's Bites",
@@ -256,7 +256,7 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 1,
+      "in_window": 2,
       "kept": 1
     },
     {
@@ -267,8 +267,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 1,
-      "kept": 1
+      "in_window": 0,
+      "kept": 0
     },
     {
       "name": "Platformer",
@@ -289,8 +289,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 1,
-      "kept": 1
+      "in_window": 2,
+      "kept": 2
     },
     {
       "name": "MIT Tech Review AI",
@@ -300,8 +300,8 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 0,
-      "kept": 0
+      "in_window": 2,
+      "kept": 2
     },
     {
       "name": "TechCrunch AI",
@@ -311,8 +311,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 7,
-      "kept": 7
+      "in_window": 9,
+      "kept": 9
     },
     {
       "name": "The Verge AI",
@@ -322,8 +322,8 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 3,
-      "kept": 3
+      "in_window": 7,
+      "kept": 7
     },
     {
       "name": "Ars Technica AI",
@@ -333,8 +333,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 0,
-      "kept": 0
+      "in_window": 2,
+      "kept": 2
     },
     {
       "name": "The Information",
@@ -344,8 +344,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 5,
-      "kept": 3
+      "in_window": 11,
+      "kept": 8
     },
     {
       "name": "Bloomberg Technology",
@@ -354,9 +354,9 @@
       "cat": "media",
       "status": "ok",
       "error": "",
-      "entries": 17,
-      "in_window": 16,
-      "kept": 6
+      "entries": 20,
+      "in_window": 19,
+      "kept": 11
     },
     {
       "name": "FT 人工智慧",
@@ -366,8 +366,8 @@
       "status": "ok",
       "error": "",
       "entries": 25,
-      "in_window": 5,
-      "kept": 5
+      "in_window": 10,
+      "kept": 10
     },
     {
       "name": "arXiv cs.AI",
@@ -432,8 +432,8 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 0,
-      "kept": 0
+      "in_window": 1,
+      "kept": 1
     },
     {
       "name": "Claude Code releases",
@@ -443,8 +443,8 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 0,
-      "kept": 0
+      "in_window": 1,
+      "kept": 1
     },
     {
       "name": "Codex CLI releases",
@@ -454,8 +454,8 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 1,
-      "kept": 1
+      "in_window": 0,
+      "kept": 0
     },
     {
       "name": "GitHub Blog",
@@ -476,8 +476,8 @@
       "status": "ok",
       "error": "",
       "entries": 50,
-      "in_window": 5,
-      "kept": 1
+      "in_window": 12,
+      "kept": 3
     },
     {
       "name": "SecurityWeek AI",
@@ -498,8 +498,8 @@
       "status": "ok",
       "error": "",
       "entries": 50,
-      "in_window": 0,
-      "kept": 0
+      "in_window": 3,
+      "kept": 2
     },
     {
       "name": "The Register Security",
@@ -509,8 +509,8 @@
       "status": "ok",
       "error": "",
       "entries": 50,
-      "in_window": 1,
-      "kept": 1
+      "in_window": 10,
+      "kept": 5
     },
     {
       "name": "Infosecurity Magazine",
@@ -520,8 +520,8 @@
       "status": "ok",
       "error": "",
       "entries": 250,
-      "in_window": 0,
-      "kept": 0
+      "in_window": 7,
+      "kept": 1
     },
     {
       "name": "Help Net Security",
@@ -531,8 +531,8 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 3,
-      "kept": 1
+      "in_window": 10,
+      "kept": 4
     },
     {
       "name": "iThome 資安",
@@ -542,8 +542,8 @@
       "status": "ok",
       "error": "",
       "entries": 30,
-      "in_window": 15,
-      "kept": 8
+      "in_window": 23,
+      "kept": 12
     },
     {
       "name": "Unit 42",
@@ -553,7 +553,7 @@
       "status": "ok",
       "error": "",
       "entries": 15,
-      "in_window": 0,
+      "in_window": 1,
       "kept": 0
     },
     {
@@ -563,8 +563,8 @@
       "cat": "security",
       "status": "ok",
       "error": "",
-      "entries": 749,
-      "in_window": 0,
+      "entries": 750,
+      "in_window": 1,
       "kept": 0
     },
     {
@@ -597,8 +597,8 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 0,
-      "kept": 0
+      "in_window": 2,
+      "kept": 1
     },
     {
       "name": "ITmedia AI+",
@@ -608,8 +608,9 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 12,
-      "kept": 12
+      "in_window": 14,
+      "kept": 12,
+      "capped": 2
     },
     {
       "name": "Qiita AI タグ",
@@ -630,9 +631,9 @@
       "status": "ok",
       "error": "",
       "entries": 30,
-      "in_window": 29,
+      "in_window": 30,
       "kept": 12,
-      "capped": 4
+      "capped": 5
     },
     {
       "name": "ASCII.jp",
@@ -643,7 +644,7 @@
       "error": "",
       "entries": 30,
       "in_window": 30,
-      "kept": 4
+      "kept": 7
     },
     {
       "name": "Nikkei xTECH",
@@ -653,8 +654,8 @@
       "status": "ok",
       "error": "",
       "entries": 100,
-      "in_window": 29,
-      "kept": 4
+      "in_window": 56,
+      "kept": 9
     },
     {
       "name": "量子位 QbitAI",
@@ -664,8 +665,8 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 8,
-      "kept": 8
+      "in_window": 10,
+      "kept": 10
     },
     {
       "name": "iThome",
@@ -675,8 +676,9 @@
       "status": "ok",
       "error": "",
       "entries": 30,
-      "in_window": 18,
-      "kept": 8
+      "in_window": 30,
+      "kept": 12,
+      "capped": 2
     },
     {
       "name": "APPSO (愛範兒)",
@@ -686,8 +688,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 6,
-      "kept": 4
+      "in_window": 14,
+      "kept": 10
     },
     {
       "name": "GamesIndustry.biz",
@@ -697,8 +699,8 @@
       "status": "ok",
       "error": "",
       "entries": 100,
-      "in_window": 0,
-      "kept": 0
+      "in_window": 7,
+      "kept": 1
     },
     {
       "name": "Game Developer",
@@ -708,7 +710,7 @@
       "status": "ok",
       "error": "",
       "entries": 50,
-      "in_window": 0,
+      "in_window": 2,
       "kept": 0
     },
     {
@@ -719,7 +721,7 @@
       "status": "ok",
       "error": "",
       "entries": 50,
-      "in_window": 0,
+      "in_window": 2,
       "kept": 0
     },
     {
@@ -741,7 +743,7 @@
       "status": "ok",
       "error": "",
       "entries": 100,
-      "in_window": 27,
+      "in_window": 55,
       "kept": 1
     },
     {
@@ -752,7 +754,7 @@
       "status": "ok",
       "error": "",
       "entries": 50,
-      "in_window": 27,
+      "in_window": 41,
       "kept": 0
     },
     {
@@ -760,11 +762,11 @@
       "url": "https://www.youxituoluo.com/feed",
       "lang": "zh-CN",
       "cat": "game",
-      "status": "ok",
-      "error": "",
-      "entries": 30,
-      "in_window": 3,
-      "kept": 2
+      "status": "fail",
+      "error": "www.youxituoluo.com: ConnectTimeout",
+      "entries": 0,
+      "in_window": 0,
+      "kept": 0
     },
     {
       "name": "AI and Games",
@@ -796,7 +798,7 @@
       "status": "ok",
       "error": "",
       "entries": 100,
-      "in_window": 0,
+      "in_window": 1,
       "kept": 0
     },
     {
@@ -807,7 +809,7 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 0,
+      "in_window": 3,
       "kept": 0
     },
     {
@@ -818,8 +820,8 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 1,
-      "kept": 0
+      "in_window": 4,
+      "kept": 2
     },
     {
       "name": "PocketGamer.biz",
@@ -829,8 +831,8 @@
       "status": "ok",
       "error": "",
       "entries": 50,
-      "in_window": 1,
-      "kept": 0
+      "in_window": 8,
+      "kept": 1
     },
     {
       "name": "Game World Observer",
@@ -840,8 +842,8 @@
       "status": "ok",
       "error": "",
       "entries": 100,
-      "in_window": 0,
-      "kept": 0
+      "in_window": 1,
+      "kept": 1
     },
     {
       "name": "AUTOMATON (EN)",
@@ -851,7 +853,7 @@
       "status": "ok",
       "error": "",
       "entries": 30,
-      "in_window": 0,
+      "in_window": 7,
       "kept": 0
     },
     {
@@ -884,7 +886,7 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 0,
+      "in_window": 10,
       "kept": 0
     },
     {
@@ -895,7 +897,7 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 7,
+      "in_window": 10,
       "kept": 0
     },
     {
@@ -934,12 +936,12 @@
   ],
   "failures": [
     {
-      "name": "Microsoft Source AI",
-      "url": "https://news.microsoft.com/source/topics/ai/feed/",
-      "lang": "en",
-      "cat": "vendor",
+      "name": "遊戲陀螺",
+      "url": "https://www.youxituoluo.com/feed",
+      "lang": "zh-CN",
+      "cat": "game",
       "status": "fail",
-      "error": "news.microsoft.com: TooManyRedirects",
+      "error": "www.youxituoluo.com: ConnectTimeout",
       "entries": 0,
       "in_window": 0,
       "kept": 0

@@ -1,9 +1,9 @@
 {
-  "Microsoft Source AI": {
+  "遊戲陀螺": {
     "streak": 1,
-    "since": "2026-12-14",
-    "last_date": "2026-12-14",
-    "error": "news.microsoft.com: TooManyRedirects",
-    "url": "https://news.microsoft.com/source/topics/ai/feed/"
+    "since": "2026-12-15",
+    "last_date": "2026-12-15",
+    "error": "www.youxituoluo.com: ConnectTimeout",
+    "url": "https://www.youxituoluo.com/feed"
   }
 }
