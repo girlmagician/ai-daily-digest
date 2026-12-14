@@ -34,7 +34,7 @@
 | 來源失敗通知 | 某來源**剛好**連續失敗 3 天時開一張 issue（GitHub 寄信）；持續壞掉不重複開 | `collect.update_source_health()` ＋ workflow「來源連續失敗通知」 |
 | 認證 | GitHub Secret `CLAUDE_CODE_OAUTH_TOKEN` | repo Settings → Secrets |
 | 執行報告 | `out/` 上傳為 artifact，保留 14 天（失敗時也上傳） | 同上 |
-| 看門狗 | `cron` 三次：UTC 01:17 / 03:17 / 05:17（名目台北 09:17 / 11:17 / 13:17，**實際延遲 5～7 小時，真正跑在台北 14:30～20:16**） | `.github/workflows/watchdog.yml` |
+| 看門狗 | `cron` 三次：UTC 01:17 / 03:17 / 05:17（名目台北 09:17 / 11:17 / 13:17，**實際延遲 5～7 小時，真正跑在台北 14:30～20:16**；2026-12 延遲已到 12～17 小時，會落到隔天凌晨，**09:00 前一律不動作**） | `.github/workflows/watchdog.yml` |
 
 **為什麼避開整點**：整點是全球最熱門的 cron 時間，GitHub 排程佇列會延遲更久；
 且 Anthropic 端同樣是尖峰（實測 UTC 00:00 觸發時策展呼叫收到 529 Overloaded）。
@@ -456,6 +456,7 @@ API 來源（GDELT、arXiv API、Gmail API 等）。**要加來源前先看這�
 
 | 日期 | 變更 | commit |
 |---|---|---|
+| 2026-12-14 | 看門狗加「台北 09:00 以前不動作」：GitHub 延遲拉長到 +12～+17 小時，前一天的看門狗拖到隔天凌晨才跑，把當天日報提早觸發（12/1～12/14 有 10 天凌晨出稿，12/14 只剩 16 則），07:40 準時觸發反被跳過。同日 GitHub Pages 部署出現 0 位元組檔案（archive.html、12-14／index 的 gzip 版），以空 commit 重新部署修復 | |
 | 2026-11-25 | 新增「資訊安全」組：12 個資安來源（`cat: security`）、候選保障 7 則、策展每天 3～5 則且程式強制上限 5；日報 30→35 則、`--top` 45→50。本機實測 34 則、US$2.66（Opus $1.96＝策展＋核對、Sonnet $0.70＝翻譯） | |
 | 2026-11-25 | 主要觸發改由 Cloudflare Worker（台北 07:40／08:35）；`guard` 把 `trigger=cloudflare` 當排程；模型升級 Opus 5.5／Sonnet 5.5；新增事實核對（Opus 5.5）；翻譯與核對 3 批平行；翻譯單則失敗改用 Sonnet 5 再試；CLI 加 `--strict-mcp-config`；逐筆用量紀錄；遊戲類取消「每天 5 則」目標改為寧缺勿濫 | |
 | 2026-11-24 | 來源審視：新增 11 個來源、修復 GamesBeat、移除 3 個、Bloomberg 降權（見第四節）；論文 5→3；遊戲保障席次 `--min-game 6`；策展規則 2.8 股市從嚴、2.9 版本更新；來源連續失敗 3 天開 issue；`sources.yaml` 新增 `max_items`／`title_prefix`／`skip_title` | |
