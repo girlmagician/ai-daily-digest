@@ -5,33 +5,5 @@
     "last_date": "2026-12-14",
     "error": "news.microsoft.com: TooManyRedirects",
     "url": "https://news.microsoft.com/source/topics/ai/feed/"
-  },
-  "arXiv cs.AI": {
-    "streak": 1,
-    "since": "2026-12-14",
-    "last_date": "2026-12-14",
-    "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: HTTP 403",
-    "url": "https://rss.arxiv.org/rss/cs.AI"
-  },
-  "arXiv cs.CL": {
-    "streak": 2,
-    "since": "2026-12-13",
-    "last_date": "2026-12-14",
-    "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: HTTP 403",
-    "url": "https://rss.arxiv.org/rss/cs.CL"
-  },
-  "arXiv cs.LG": {
-    "streak": 2,
-    "since": "2026-12-13",
-    "last_date": "2026-12-14",
-    "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: HTTP 403",
-    "url": "https://rss.arxiv.org/rss/cs.LG"
-  },
-  "Naavik": {
-    "streak": 1,
-    "since": "2026-12-14",
-    "last_date": "2026-12-14",
-    "error": "naavik.co: HTTP 415",
-    "url": "https://naavik.co/feed/"
   }
 }
