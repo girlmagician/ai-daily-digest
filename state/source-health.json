@@ -1,1 +1,16 @@
-{}
+{
+  "The Register Security": {
+    "streak": 1,
+    "since": "2026-12-17",
+    "last_date": "2026-12-17",
+    "error": "www.theregister.com: 解析不到項目",
+    "url": "https://www.theregister.com/security/headlines.atom"
+  },
+  "Naavik": {
+    "streak": 1,
+    "since": "2026-12-17",
+    "last_date": "2026-12-17",
+    "error": "naavik.co: HTTP 415",
+    "url": "https://naavik.co/feed/"
+  }
+}
