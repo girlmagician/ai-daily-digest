@@ -1,1 +1,9 @@
-{}
+{
+  "The Register Security": {
+    "streak": 1,
+    "since": "2026-12-19",
+    "last_date": "2026-12-19",
+    "error": "www.theregister.com: 解析不到項目",
+    "url": "https://www.theregister.com/security/headlines.atom"
+  }
+}
