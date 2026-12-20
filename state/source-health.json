@@ -1,43 +1,36 @@
 {
-  "arXiv cs.AI": {
+  "Microsoft Source AI": {
     "streak": 1,
+    "since": "2026-12-21",
+    "last_date": "2026-12-21",
+    "error": "news.microsoft.com: TooManyRedirects",
+    "url": "https://news.microsoft.com/source/topics/ai/feed/"
+  },
+  "arXiv cs.AI": {
+    "streak": 2,
     "since": "2026-12-20",
-    "last_date": "2026-12-20",
+    "last_date": "2026-12-21",
     "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: 解析不到項目",
     "url": "https://rss.arxiv.org/rss/cs.AI"
   },
   "arXiv cs.CL": {
-    "streak": 1,
+    "streak": 2,
     "since": "2026-12-20",
-    "last_date": "2026-12-20",
-    "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: 解析不到項目",
+    "last_date": "2026-12-21",
+    "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: HTTP 403",
     "url": "https://rss.arxiv.org/rss/cs.CL"
   },
   "arXiv cs.LG": {
-    "streak": 1,
+    "streak": 2,
     "since": "2026-12-20",
-    "last_date": "2026-12-20",
+    "last_date": "2026-12-21",
     "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: HTTP 403",
     "url": "https://rss.arxiv.org/rss/cs.LG"
   },
-  "The Register Security": {
-    "streak": 2,
-    "since": "2026-12-19",
-    "last_date": "2026-12-20",
-    "error": "www.theregister.com: HTTP 403",
-    "url": "https://www.theregister.com/security/headlines.atom"
-  },
-  "遊戲陀螺": {
-    "streak": 1,
-    "since": "2026-12-20",
-    "last_date": "2026-12-20",
-    "error": "www.youxituoluo.com: ConnectTimeout",
-    "url": "https://www.youxituoluo.com/feed"
-  },
   "Naavik": {
-    "streak": 1,
+    "streak": 2,
     "since": "2026-12-20",
-    "last_date": "2026-12-20",
+    "last_date": "2026-12-21",
     "error": "naavik.co: HTTP 415",
     "url": "https://naavik.co/feed/"
   }
