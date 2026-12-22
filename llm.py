@@ -44,11 +44,17 @@ CLI = shutil.which("claude") or shutil.which("claude.cmd") or shutil.which("clau
 # （Opus 5 是 high），策展需要判斷力，所以 EFFORT_CURATE 明確設 high。
 # Sonnet 5.5 的安全分類器對資安內容較敏感，翻譯單則失敗時會改用
 # MODEL_TRANSLATE_FALLBACK（上一代）再試一次，見 translate.py。
-MODEL_CURATE = "claude-opus-5-5"
-MODEL_TRANSLATE = "claude-sonnet-5-5"
-MODEL_TRANSLATE_FALLBACK = "claude-sonnet-5"
+#
+# 2026-12-22 再升一代（使用者決定）：Opus 5.5 → Opus 5.6、Sonnet 5.5 → Sonnet 5.6，
+# 單價都不變。同一批 53 則候選本機 A/B 實測：5.6 翻譯 0 則失敗（5.5 漏掉 1 則）、
+# Gemini 兩個模型盲測各判 5.6 勝 16／18 組（共 26 組）、半形標點 0 處（5.5 有 53 處）、
+# 成本 US$3.04 vs 3.08。紀錄在 ..\_作業紀錄_20261222_模型5.6比較\。
+# 備援維持「上一代 Sonnet」，所以改成 Sonnet 5.5。
+MODEL_CURATE = "claude-opus-5-6"
+MODEL_TRANSLATE = "claude-sonnet-5-6"
+MODEL_TRANSLATE_FALLBACK = "claude-sonnet-5-5"
 # 事實核對：用跟翻譯不同、判斷力較強的模型，才不會自己核對自己
-MODEL_FACTCHECK = "claude-opus-5-5"
+MODEL_FACTCHECK = "claude-opus-5-6"
 EFFORT_CURATE = "high"
 EFFORT_FACTCHECK = "high"
 

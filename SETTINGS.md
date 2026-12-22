@@ -138,9 +138,9 @@ python render.py                          # 產生網頁
 | `BATCH_SIZE` | 5 | 翻譯與事實核對的分批大小 |
 | `TRANSLATE_WORKERS` | 3 | 翻譯與事實核對同時跑幾批（2026-11-25 起平行） |
 | `INPUT_CHARS` | 4000 | 送進翻譯的單則字數上限 |
-| 策展模型 | `claude-opus-5-5`，effort `high` | `llm.MODEL_CURATE`、`EFFORT_CURATE`。Opus 5.5 預設 effort 是 medium，要明確設 |
-| 翻譯模型 | `claude-sonnet-5-5` | `llm.MODEL_TRANSLATE`。單則失敗時改用 `MODEL_TRANSLATE_FALLBACK`（`claude-sonnet-5`）再試 |
-| 事實核對模型 | `claude-opus-5-5`，effort `high` | `llm.MODEL_FACTCHECK`。逐則比對譯文與原文（數字／名稱／日期／語氣／無中生有）；問題必須附上逐字對得上的引文才採信，修正版要再過 `verify()`。確認有錯卻修不好的事實類錯誤會捨棄整則 |
+| 策展模型 | `claude-opus-5-6`，effort `high` | `llm.MODEL_CURATE`、`EFFORT_CURATE`。Opus 5.5／5.6 預設 effort 是 medium，要明確設 |
+| 翻譯模型 | `claude-sonnet-5-6` | `llm.MODEL_TRANSLATE`。單則失敗時改用 `MODEL_TRANSLATE_FALLBACK`（`claude-sonnet-5-5`）再試 |
+| 事實核對模型 | `claude-opus-5-6`，effort `high` | `llm.MODEL_FACTCHECK`。逐則比對譯文與原文（數字／名稱／日期／語氣／無中生有）；問題必須附上逐字對得上的引文才採信，修正版要再過 `verify()`。確認有錯卻修不好的事實類錯誤會捨棄整則 |
 | 分組 | 模型與產品發布／產業與資本／研究與論文／遊戲與娛樂／**資訊安全**／政策與法規／工程與工具／其他 | `GROUPS`（頁面順序在 `render.GROUP_ORDER`，資訊安全排在遊戲之後） |
 | 標記種類 | 譯／摘／僅標題 | `KINDS` |
 
@@ -456,6 +456,7 @@ API 來源（GDELT、arXiv API、Gmail API 等）。**要加來源前先看這�
 
 | 日期 | 變更 | commit |
 |---|---|---|
+| 2026-12-22 | 模型升級 Opus 5.6／Sonnet 5.6（單價不變），翻譯備援改為 Sonnet 5.5。同批候選本機 A/B：5.6 翻譯 0 則失敗（5.5 漏 1 則）、Gemini 兩模型盲測 5.6 勝 16、18／26 組、半形標點 0 處（5.5 有 53 處）、US$3.04 vs 3.08。紀錄：`..\_作業紀錄_20261222_模型5.6比較\` | |
 | 2026-12-14 | 看門狗加「台北 09:00 以前不動作」：GitHub 延遲拉長到 +12～+17 小時，前一天的看門狗拖到隔天凌晨才跑，把當天日報提早觸發（12/1～12/14 有 10 天凌晨出稿，12/14 只剩 16 則），07:40 準時觸發反被跳過。同日 GitHub Pages 部署出現 0 位元組檔案（archive.html、12-14／index 的 gzip 版），以空 commit 重新部署修復 | |
 | 2026-11-25 | 新增「資訊安全」組：12 個資安來源（`cat: security`）、候選保障 7 則、策展每天 3～5 則且程式強制上限 5；日報 30→35 則、`--top` 45→50。本機實測 34 則、US$2.66（Opus $1.96＝策展＋核對、Sonnet $0.70＝翻譯） | |
 | 2026-11-25 | 主要觸發改由 Cloudflare Worker（台北 07:40／08:35）；`guard` 把 `trigger=cloudflare` 當排程；模型升級 Opus 5.5／Sonnet 5.5；新增事實核對（Opus 5.5）；翻譯與核對 3 批平行；翻譯單則失敗改用 Sonnet 5 再試；CLI 加 `--strict-mcp-config`；逐筆用量紀錄；遊戲類取消「每天 5 則」目標改為寧缺勿濫 | |
