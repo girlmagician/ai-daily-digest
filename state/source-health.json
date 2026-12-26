@@ -1,9 +1,9 @@
 {
   "遊戲陀螺": {
-    "streak": 1,
+    "streak": 2,
     "since": "2026-12-26",
-    "last_date": "2026-12-26",
-    "error": "www.youxituoluo.com: ConnectTimeout",
+    "last_date": "2026-12-27",
+    "error": "www.youxituoluo.com: ReadTimeout",
     "url": "https://www.youxituoluo.com/feed"
   }
 }
