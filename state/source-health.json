@@ -1,9 +1,23 @@
 {
-  "遊戲陀螺": {
-    "streak": 2,
-    "since": "2026-12-26",
-    "last_date": "2026-12-27",
-    "error": "www.youxituoluo.com: ReadTimeout",
-    "url": "https://www.youxituoluo.com/feed"
+  "arXiv cs.AI": {
+    "streak": 1,
+    "since": "2026-12-28",
+    "last_date": "2026-12-28",
+    "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: 解析不到項目",
+    "url": "https://rss.arxiv.org/rss/cs.AI"
+  },
+  "arXiv cs.CL": {
+    "streak": 1,
+    "since": "2026-12-28",
+    "last_date": "2026-12-28",
+    "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: 解析不到項目",
+    "url": "https://rss.arxiv.org/rss/cs.CL"
+  },
+  "arXiv cs.LG": {
+    "streak": 1,
+    "since": "2026-12-28",
+    "last_date": "2026-12-28",
+    "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: 解析不到項目",
+    "url": "https://rss.arxiv.org/rss/cs.LG"
   }
 }

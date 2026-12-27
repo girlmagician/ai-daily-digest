@@ -1,31 +1,31 @@
 {
-  "generated_at_utc": "2026-12-26T21:42:11.374328+00:00",
+  "generated_at_utc": "2026-12-27T22:07:43.940021+00:00",
   "window_hours": 48,
   "sources_total": 82,
-  "sources_ok": 81,
-  "sources_failed": 1,
-  "raw_items": 1129,
-  "contentless_dropped": 3,
-  "clustered_items": 887,
-  "already_published": 29,
-  "candidate_items": 858,
-  "papers_pool_size": 764,
-  "papers_with_signal": 38,
-  "papers_selected": 3,
+  "sources_ok": 79,
+  "sources_failed": 3,
+  "raw_items": 105,
+  "contentless_dropped": 1,
+  "clustered_items": 96,
+  "already_published": 17,
+  "candidate_items": 79,
+  "papers_pool_size": 0,
+  "papers_with_signal": 0,
+  "papers_selected": 0,
   "hf_papers": {
-    "matched": 24,
-    "added": 26,
-    "papers": 41,
+    "matched": 0,
+    "added": 0,
+    "papers": 0,
     "error": ""
   },
   "hn": {
-    "stories": 200,
+    "stories": 187,
     "matched": 0,
-    "added": 38,
-    "stale_titles": 1,
+    "added": 42,
+    "stale_titles": 0,
     "error": ""
   },
-  "time_clamped": 0,
+  "time_clamped": 2,
   "time_estimated": 0,
   "per_source": [
     {
@@ -190,8 +190,8 @@
       "status": "ok",
       "error": "",
       "entries": 30,
-      "in_window": 5,
-      "kept": 5
+      "in_window": 4,
+      "kept": 4
     },
     {
       "name": "Import AI",
@@ -212,8 +212,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 0,
-      "kept": 0
+      "in_window": 1,
+      "kept": 1
     },
     {
       "name": "Interconnects",
@@ -234,8 +234,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 1,
-      "kept": 1
+      "in_window": 0,
+      "kept": 0
     },
     {
       "name": "Ben's Bites",
@@ -289,8 +289,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 1,
-      "kept": 1
+      "in_window": 2,
+      "kept": 2
     },
     {
       "name": "MIT Tech Review AI",
@@ -311,8 +311,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 4,
-      "kept": 4
+      "in_window": 5,
+      "kept": 5
     },
     {
       "name": "The Verge AI",
@@ -322,8 +322,8 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 1,
-      "kept": 1
+      "in_window": 0,
+      "kept": 0
     },
     {
       "name": "Ars Technica AI",
@@ -344,8 +344,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 3,
-      "kept": 1
+      "in_window": 5,
+      "kept": 2
     },
     {
       "name": "Bloomberg Technology",
@@ -354,9 +354,9 @@
       "cat": "media",
       "status": "ok",
       "error": "",
-      "entries": 3,
-      "in_window": 3,
-      "kept": 1
+      "entries": 5,
+      "in_window": 5,
+      "kept": 2
     },
     {
       "name": "FT 人工智慧",
@@ -366,44 +366,41 @@
       "status": "ok",
       "error": "",
       "entries": 25,
-      "in_window": 6,
-      "kept": 6
+      "in_window": 5,
+      "kept": 5
     },
     {
       "name": "arXiv cs.AI",
-      "url": "http://export.arxiv.org/rss/cs.AI",
+      "url": "https://rss.arxiv.org/rss/cs.AI",
       "lang": "en",
       "cat": "paper",
-      "status": "ok",
-      "error": "",
-      "entries": 401,
-      "in_window": 401,
-      "kept": 401,
-      "fallback": true
+      "status": "fail",
+      "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: 解析不到項目",
+      "entries": 0,
+      "in_window": 0,
+      "kept": 0
     },
     {
       "name": "arXiv cs.CL",
-      "url": "http://export.arxiv.org/rss/cs.CL",
+      "url": "https://rss.arxiv.org/rss/cs.CL",
       "lang": "en",
       "cat": "paper",
-      "status": "ok",
-      "error": "",
-      "entries": 208,
-      "in_window": 208,
-      "kept": 208,
-      "fallback": true
+      "status": "fail",
+      "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: 解析不到項目",
+      "entries": 0,
+      "in_window": 0,
+      "kept": 0
     },
     {
       "name": "arXiv cs.LG",
-      "url": "http://export.arxiv.org/rss/cs.LG",
+      "url": "https://rss.arxiv.org/rss/cs.LG",
       "lang": "en",
       "cat": "paper",
-      "status": "ok",
-      "error": "",
-      "entries": 365,
-      "in_window": 365,
-      "kept": 365,
-      "fallback": true
+      "status": "fail",
+      "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: 解析不到項目",
+      "entries": 0,
+      "in_window": 0,
+      "kept": 0
     },
     {
       "name": "llama.cpp releases",
@@ -424,8 +421,8 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 1,
-      "kept": 1
+      "in_window": 0,
+      "kept": 0
     },
     {
       "name": "Ollama releases",
@@ -435,8 +432,8 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 1,
-      "kept": 1
+      "in_window": 0,
+      "kept": 0
     },
     {
       "name": "Claude Code releases",
@@ -479,7 +476,7 @@
       "status": "ok",
       "error": "",
       "entries": 50,
-      "in_window": 11,
+      "in_window": 3,
       "kept": 0
     },
     {
@@ -512,7 +509,7 @@
       "status": "ok",
       "error": "",
       "entries": 50,
-      "in_window": 0,
+      "in_window": 1,
       "kept": 0
     },
     {
@@ -545,8 +542,8 @@
       "status": "ok",
       "error": "",
       "entries": 30,
-      "in_window": 7,
-      "kept": 7
+      "in_window": 1,
+      "kept": 1
     },
     {
       "name": "Unit 42",
@@ -600,7 +597,7 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 1,
+      "in_window": 0,
       "kept": 0
     },
     {
@@ -611,8 +608,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 12,
-      "kept": 12
+      "in_window": 6,
+      "kept": 6
     },
     {
       "name": "Qiita AI タグ",
@@ -633,9 +630,8 @@
       "status": "ok",
       "error": "",
       "entries": 30,
-      "in_window": 30,
-      "kept": 12,
-      "capped": 1
+      "in_window": 17,
+      "kept": 6
     },
     {
       "name": "ASCII.jp",
@@ -656,8 +652,8 @@
       "status": "ok",
       "error": "",
       "entries": 100,
-      "in_window": 6,
-      "kept": 2
+      "in_window": 2,
+      "kept": 0
     },
     {
       "name": "量子位 QbitAI",
@@ -678,8 +674,8 @@
       "status": "ok",
       "error": "",
       "entries": 30,
-      "in_window": 11,
-      "kept": 6
+      "in_window": 2,
+      "kept": 1
     },
     {
       "name": "APPSO (愛範兒)",
@@ -689,8 +685,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 7,
-      "kept": 4
+      "in_window": 3,
+      "kept": 2
     },
     {
       "name": "GamesIndustry.biz",
@@ -700,7 +696,7 @@
       "status": "ok",
       "error": "",
       "entries": 100,
-      "in_window": 1,
+      "in_window": 2,
       "kept": 0
     },
     {
@@ -744,8 +740,8 @@
       "status": "ok",
       "error": "",
       "entries": 100,
-      "in_window": 56,
-      "kept": 2
+      "in_window": 9,
+      "kept": 0
     },
     {
       "name": "電ファミニコゲーマー",
@@ -755,17 +751,17 @@
       "status": "ok",
       "error": "",
       "entries": 50,
-      "in_window": 50,
-      "kept": 1
+      "in_window": 32,
+      "kept": 0
     },
     {
       "name": "遊戲陀螺",
       "url": "https://www.youxituoluo.com/feed",
       "lang": "zh-CN",
       "cat": "game",
-      "status": "fail",
-      "error": "www.youxituoluo.com: ReadTimeout",
-      "entries": 0,
+      "status": "ok",
+      "error": "",
+      "entries": 30,
       "in_window": 0,
       "kept": 0
     },
@@ -821,7 +817,7 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 3,
+      "in_window": 0,
       "kept": 0
     },
     {
@@ -843,7 +839,7 @@
       "status": "ok",
       "error": "",
       "entries": 100,
-      "in_window": 1,
+      "in_window": 0,
       "kept": 0
     },
     {
@@ -854,7 +850,7 @@
       "status": "ok",
       "error": "",
       "entries": 30,
-      "in_window": 9,
+      "in_window": 1,
       "kept": 0
     },
     {
@@ -876,8 +872,8 @@
       "status": "ok",
       "error": "",
       "entries": 100,
-      "in_window": 0,
-      "kept": 0
+      "in_window": 2,
+      "kept": 1
     },
     {
       "name": "SBC News",
@@ -937,12 +933,34 @@
   ],
   "failures": [
     {
-      "name": "遊戲陀螺",
-      "url": "https://www.youxituoluo.com/feed",
-      "lang": "zh-CN",
-      "cat": "game",
+      "name": "arXiv cs.AI",
+      "url": "https://rss.arxiv.org/rss/cs.AI",
+      "lang": "en",
+      "cat": "paper",
       "status": "fail",
-      "error": "www.youxituoluo.com: ReadTimeout",
+      "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: 解析不到項目",
+      "entries": 0,
+      "in_window": 0,
+      "kept": 0
+    },
+    {
+      "name": "arXiv cs.CL",
+      "url": "https://rss.arxiv.org/rss/cs.CL",
+      "lang": "en",
+      "cat": "paper",
+      "status": "fail",
+      "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: 解析不到項目",
+      "entries": 0,
+      "in_window": 0,
+      "kept": 0
+    },
+    {
+      "name": "arXiv cs.LG",
+      "url": "https://rss.arxiv.org/rss/cs.LG",
+      "lang": "en",
+      "cat": "paper",
+      "status": "fail",
+      "error": "rss.arxiv.org: 解析不到項目；export.arxiv.org: 解析不到項目",
       "entries": 0,
       "in_window": 0,
       "kept": 0
