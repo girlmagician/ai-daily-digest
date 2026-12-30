@@ -1,27 +1,27 @@
 {
-  "generated_at_utc": "2026-12-29T23:28:18.936576+00:00",
+  "generated_at_utc": "2026-12-30T23:31:29.565224+00:00",
   "window_hours": 48,
   "sources_total": 82,
   "sources_ok": 81,
   "sources_failed": 1,
-  "raw_items": 1906,
-  "contentless_dropped": 1,
-  "clustered_items": 1611,
-  "already_published": 35,
-  "candidate_items": 1576,
-  "papers_pool_size": 1368,
-  "papers_with_signal": 50,
+  "raw_items": 1249,
+  "contentless_dropped": 2,
+  "clustered_items": 1009,
+  "already_published": 29,
+  "candidate_items": 980,
+  "papers_pool_size": 768,
+  "papers_with_signal": 65,
   "papers_selected": 3,
   "hf_papers": {
-    "matched": 29,
-    "added": 33,
-    "papers": 53,
+    "matched": 20,
+    "added": 55,
+    "papers": 68,
     "error": ""
   },
   "hn": {
-    "stories": 283,
-    "matched": 3,
-    "added": 79,
+    "stories": 268,
+    "matched": 4,
+    "added": 83,
     "stale_titles": 0,
     "error": ""
   },
@@ -80,8 +80,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 3,
-      "kept": 3
+      "in_window": 2,
+      "kept": 2
     },
     {
       "name": "Google Developers Blog",
@@ -157,8 +157,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 5,
-      "kept": 5
+      "in_window": 6,
+      "kept": 6
     },
     {
       "name": "Hugging Face Blog",
@@ -190,8 +190,8 @@
       "status": "ok",
       "error": "",
       "entries": 30,
-      "in_window": 1,
-      "kept": 1
+      "in_window": 4,
+      "kept": 4
     },
     {
       "name": "Import AI",
@@ -212,8 +212,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 3,
-      "kept": 3
+      "in_window": 4,
+      "kept": 4
     },
     {
       "name": "Interconnects",
@@ -256,7 +256,7 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 2,
+      "in_window": 1,
       "kept": 0
     },
     {
@@ -311,8 +311,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 7,
-      "kept": 7
+      "in_window": 6,
+      "kept": 6
     },
     {
       "name": "The Verge AI",
@@ -333,8 +333,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 1,
-      "kept": 1
+      "in_window": 0,
+      "kept": 0
     },
     {
       "name": "The Information",
@@ -344,8 +344,9 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 18,
-      "kept": 10
+      "in_window": 20,
+      "kept": 12,
+      "capped": 2
     },
     {
       "name": "Bloomberg Technology",
@@ -356,7 +357,7 @@
       "error": "",
       "entries": 20,
       "in_window": 19,
-      "kept": 11
+      "kept": 10
     },
     {
       "name": "FT 人工智慧",
@@ -366,8 +367,8 @@
       "status": "ok",
       "error": "",
       "entries": 25,
-      "in_window": 6,
-      "kept": 6
+      "in_window": 10,
+      "kept": 10
     },
     {
       "name": "arXiv cs.AI",
@@ -376,10 +377,9 @@
       "cat": "paper",
       "status": "ok",
       "error": "",
-      "entries": 904,
-      "in_window": 904,
-      "kept": 600,
-      "capped": 304
+      "entries": 358,
+      "in_window": 358,
+      "kept": 358
     },
     {
       "name": "arXiv cs.CL",
@@ -388,9 +388,9 @@
       "cat": "paper",
       "status": "ok",
       "error": "",
-      "entries": 419,
-      "in_window": 419,
-      "kept": 419
+      "entries": 194,
+      "in_window": 194,
+      "kept": 194
     },
     {
       "name": "arXiv cs.LG",
@@ -399,10 +399,9 @@
       "cat": "paper",
       "status": "ok",
       "error": "",
-      "entries": 941,
-      "in_window": 941,
-      "kept": 600,
-      "capped": 341
+      "entries": 386,
+      "in_window": 386,
+      "kept": 386
     },
     {
       "name": "llama.cpp releases",
@@ -434,8 +433,8 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 0,
-      "kept": 0
+      "in_window": 2,
+      "kept": 2
     },
     {
       "name": "Claude Code releases",
@@ -468,7 +467,7 @@
       "error": "",
       "entries": 10,
       "in_window": 2,
-      "kept": 1
+      "kept": 2
     },
     {
       "name": "The Hacker News",
@@ -478,8 +477,8 @@
       "status": "ok",
       "error": "",
       "entries": 50,
-      "in_window": 25,
-      "kept": 10
+      "in_window": 21,
+      "kept": 6
     },
     {
       "name": "SecurityWeek AI",
@@ -489,8 +488,8 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 2,
-      "kept": 2
+      "in_window": 1,
+      "kept": 1
     },
     {
       "name": "Dark Reading",
@@ -501,7 +500,7 @@
       "error": "",
       "entries": 50,
       "in_window": 5,
-      "kept": 1
+      "kept": 2
     },
     {
       "name": "The Register Security",
@@ -511,8 +510,8 @@
       "status": "ok",
       "error": "",
       "entries": 50,
-      "in_window": 3,
-      "kept": 2
+      "in_window": 0,
+      "kept": 0
     },
     {
       "name": "Infosecurity Magazine",
@@ -534,7 +533,7 @@
       "error": "",
       "entries": 10,
       "in_window": 9,
-      "kept": 5
+      "kept": 4
     },
     {
       "name": "iThome 資安",
@@ -546,7 +545,7 @@
       "entries": 30,
       "in_window": 30,
       "kept": 12,
-      "capped": 1
+      "capped": 3
     },
     {
       "name": "Unit 42",
@@ -600,7 +599,7 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 2,
+      "in_window": 1,
       "kept": 1
     },
     {
@@ -611,9 +610,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 13,
-      "kept": 12,
-      "capped": 1
+      "in_window": 12,
+      "kept": 12
     },
     {
       "name": "Qiita AI タグ",
@@ -634,9 +632,8 @@
       "status": "ok",
       "error": "",
       "entries": 30,
-      "in_window": 30,
-      "kept": 12,
-      "capped": 3
+      "in_window": 21,
+      "kept": 8
     },
     {
       "name": "ASCII.jp",
@@ -647,7 +644,7 @@
       "error": "",
       "entries": 30,
       "in_window": 30,
-      "kept": 4
+      "kept": 0
     },
     {
       "name": "Nikkei xTECH",
@@ -657,8 +654,8 @@
       "status": "ok",
       "error": "",
       "entries": 100,
-      "in_window": 8,
-      "kept": 3
+      "in_window": 13,
+      "kept": 6
     },
     {
       "name": "量子位 QbitAI",
@@ -680,7 +677,7 @@
       "error": "",
       "entries": 30,
       "in_window": 30,
-      "kept": 8
+      "kept": 10
     },
     {
       "name": "APPSO (愛範兒)",
@@ -690,8 +687,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 14,
-      "kept": 10
+      "in_window": 13,
+      "kept": 8
     },
     {
       "name": "GamesIndustry.biz",
@@ -701,7 +698,7 @@
       "status": "ok",
       "error": "",
       "entries": 100,
-      "in_window": 1,
+      "in_window": 0,
       "kept": 0
     },
     {
@@ -745,8 +742,8 @@
       "status": "ok",
       "error": "",
       "entries": 100,
-      "in_window": 51,
-      "kept": 1
+      "in_window": 29,
+      "kept": 0
     },
     {
       "name": "電ファミニコゲーマー",
@@ -756,7 +753,7 @@
       "status": "ok",
       "error": "",
       "entries": 50,
-      "in_window": 49,
+      "in_window": 43,
       "kept": 0
     },
     {
@@ -778,8 +775,8 @@
       "status": "ok",
       "error": "",
       "entries": 20,
-      "in_window": 0,
-      "kept": 0
+      "in_window": 1,
+      "kept": 1
     },
     {
       "name": "Naavik",
@@ -800,8 +797,8 @@
       "status": "ok",
       "error": "",
       "entries": 100,
-      "in_window": 1,
-      "kept": 1
+      "in_window": 0,
+      "kept": 0
     },
     {
       "name": "MobileGamer.biz",
@@ -822,8 +819,8 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 7,
-      "kept": 1
+      "in_window": 10,
+      "kept": 4
     },
     {
       "name": "PocketGamer.biz",
@@ -833,8 +830,8 @@
       "status": "ok",
       "error": "",
       "entries": 50,
-      "in_window": 14,
-      "kept": 0
+      "in_window": 17,
+      "kept": 1
     },
     {
       "name": "Game World Observer",
@@ -844,7 +841,7 @@
       "status": "ok",
       "error": "",
       "entries": 100,
-      "in_window": 2,
+      "in_window": 5,
       "kept": 0
     },
     {
@@ -855,8 +852,8 @@
       "status": "ok",
       "error": "",
       "entries": 30,
-      "in_window": 9,
-      "kept": 1
+      "in_window": 3,
+      "kept": 0
     },
     {
       "name": "GameDiscoverCo",
@@ -888,8 +885,8 @@
       "status": "ok",
       "error": "",
       "entries": 10,
-      "in_window": 6,
-      "kept": 1
+      "in_window": 10,
+      "kept": 0
     },
     {
       "name": "Inside Asian Gaming",
@@ -921,7 +918,7 @@
       "status": "ok",
       "error": "",
       "entries": 40,
-      "in_window": 0,
+      "in_window": 1,
       "kept": 0
     },
     {
