@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 情報日報｜2027年01月01日</title>
+<meta name="description" content="每日自動彙整海外 AI 情報，翻譯成繁體中文並附上原始連結">
+<meta property="og:title" content="AI 情報日報｜2027年01月01日">
+<meta property="og:description" content="每日自動彙整海外 AI 情報，翻譯成繁體中文並附上原始連結">
+<meta property="og:type" content="website">
+<link rel="alternate" type="application/rss+xml" title="AI 情報日報" href="feed.xml">
+<style>
+:root{--bg:#fbfbfa;--card:#fff;--fg:#1a1a18;--dim:#6b6b66;--line:#e6e5e0;
+--accent:#8a5a2b;--accent-bg:#f3ece3;--hot:#c0442e;--barbg:#fbfbfaf2}
+@media(prefers-color-scheme:dark){:root{--bg:#16161a;--card:#1e1e23;--fg:#e8e8e4;
+--dim:#9a9a94;--line:#31313a;--accent:#d9a066;--accent-bg:#2a2620;--hot:#e0705a;
+--barbg:#16161af2}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+font-family:-apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;
+line-height:1.75;font-size:16px}
+.wrap{max-width:1280px;margin:0 auto;padding:24px 18px 64px}
+header{border-bottom:2px solid var(--line);padding-bottom:14px}
+h1{font-size:1.6rem;margin:0 0 4px}
+h1 a{color:inherit;text-decoration:none}
+.sub{color:var(--dim);font-size:.85rem;margin:0}
+
+/* 近 7 日快速切換 */
+.days{margin:12px 0 0;font-size:.85rem;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.days .lbl{color:var(--dim);margin-right:2px}
+.days a{color:var(--accent);text-decoration:none;border:1px solid var(--line);
+border-radius:6px;padding:2px 9px;font-variant-numeric:tabular-nums}
+.days a:hover{background:var(--accent-bg)}
+.days .now{background:var(--accent);color:var(--bg);border-color:var(--accent);
+padding:2px 9px;border-radius:6px;font-variant-numeric:tabular-nums}
+.days .more{border-style:dashed}
+
+/* 分類篩選器：捲動時固定在頂端 */
+.groups{position:sticky;top:0;z-index:10;background:var(--barbg);
+backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+margin:0 -18px 4px;padding:9px 18px;display:flex;flex-wrap:wrap;gap:7px;
+align-items:center;font-size:.85rem}
+.groups a{color:var(--fg);text-decoration:none;border:1px solid var(--line);
+border-radius:999px;padding:3px 12px;white-space:nowrap}
+.groups a:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-bg)}
+.groups a b{color:var(--dim);font-weight:400;margin-left:5px;font-size:.78rem}
+.groups a:hover b{color:var(--accent)}
+.groups .top{margin-left:auto;border-style:dashed;color:var(--dim)}
+
+/* 錨點跳轉時標題不要被固定列遮住 */
+h2{font-size:1.05rem;margin:34px 0 4px;padding-top:12px;border-top:1px solid var(--line);
+color:var(--accent);letter-spacing:.02em;scroll-margin-top:56px}
+/* 兩欄卡片。用 grid 而不是 CSS columns：grid 是先左後右（1,2／3,4），
+   閱讀順序與排名一致；columns 會變成整列往下（1,2,3 在左欄），排名就讀不出來了。
+   align-items:start 讓卡片保持自然高度，不被同列的長卡片拉長。
+   卡片本身就把行寬限制在約 38 個中文字，所以文字不需要再另外設 max-width。 */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;align-items:start;
+margin:12px 0}
+article{background:var(--card);border:1px solid var(--line);border-radius:10px;
+padding:14px 18px;margin:0}
+.t{font-size:1.06rem;font-weight:600;margin:0 0 6px;line-height:1.5}
+.t a{color:var(--fg);text-decoration:none}
+.t a:hover{color:var(--accent);text-decoration:underline}
+.n{color:var(--dim);font-variant-numeric:tabular-nums;margin-right:6px;font-weight:400}
+.s{margin:6px 0 10px;font-size:.95rem}
+.orig{color:var(--dim);font-size:.82rem;margin:6px 0;
+overflow-wrap:anywhere;border-left:2px solid var(--line);padding-left:10px}
+.meta{font-size:.78rem;color:var(--dim);display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.tag{background:var(--accent-bg);color:var(--accent);border-radius:4px;padding:1px 7px;font-size:.72rem}
+.hot{color:var(--hot);font-weight:600;text-decoration:none}
+.meta a{color:var(--dim)}
+.src{color:var(--dim);text-decoration:none;overflow-wrap:anywhere}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);
+font-size:.8rem;color:var(--dim)}
+footer h3{font-size:.85rem;margin:18px 0 6px;color:var(--fg)}
+footer ul{margin:4px 0;padding-left:20px}
+.note{background:var(--accent-bg);border-radius:8px;padding:10px 14px;
+font-size:.82rem;margin:14px 0;max-width:68em}
+ul.arc{list-style:none;padding:0}
+ul.arc li{padding:8px 0;border-bottom:1px solid var(--line)}
+ul.arc a{color:var(--accent);text-decoration:none;font-weight:600}
+/* 視窗不夠寬時收成一欄：兩欄各 450px 以下，卡片會擠得難讀 */
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+@media(max-width:640px){
+  .groups{margin:0 -14px 4px;padding:8px 14px;gap:5px;font-size:.8rem}
+  .wrap{padding:18px 14px 56px}
+}
+</style>
+</head>
+<body><div class="wrap"><header><h1><a href="index.html">AI 情報日報</a></h1><p class="sub">2027年01月01日　共 29 則　取材自過去 48 小時　產生於 2027/01/01 07:31（台北時間）</p><nav class="days"><span class="lbl">近 7 日</span><span class="now">01/01</span><a href="2026-12-31.html">12/31</a><a href="2026-12-30.html">12/30</a><a href="2026-12-29.html">12/29</a><a href="2026-12-28.html">12/28</a><a href="2026-12-27.html">12/27</a><a href="2026-12-26.html">12/26</a><a class="more" href="archive.html">更早（共 145 天）</a><a class="more fav-link" href="favorites.html">收藏</a><a class="more" href="feed.xml">RSS</a></nav></header><nav class="groups"><a href="#g0">模型與產品發布<b>3</b></a><a href="#g1">遊戲與娛樂<b>1</b></a><a href="#g2">資訊安全<b>5</b></a><a href="#g3">產業與資本<b>8</b></a><a href="#g4">研究與論文<b>6</b></a><a href="#g5">工程與工具<b>2</b></a><a href="#g6">政策與法規<b>3</b></a><a href="#g7">其他<b>1</b></a><a class="top" href="#">回到頂端</a></nav><p class="note">所有內容由程式自動收集、機器翻譯，每則都附上原始連結與原文標題供查證。譯文只改寫來源提供的文字，不補充任何外部資訊；來源未提供摘要者標為「僅標題」。標示「投稿 HN」者，時間是連結被貼上 Hacker News 的時間，原文發表日期可能更早。</p><h2 id="g0">模型與產品發布</h2><div class="grid"><article><p class="t"><span class="n">1.</span><a href="https://spacexsi.com/news/grok-5" target="_blank" rel="noopener">Grok 5 測試版推出，主攻程式、工程與知識工作</a></p><p class="s">Grok 5 以測試版推出，是主攻程式、工程與知識工作的新前沿模型，測試期間 API 價格打五折，使用上限也大幅提高。官方稱它在 SpaceX 與 Tesla 實務工程基準測試上超越所有公開模型，並在 TeslaBench 創新紀錄。成本方面，在 AA Briefcase 上領先 GPT-6.3 Astra 且成本低 55%；在 OfficeQA Pro V2 上，每項任務成本比 Gemini 4 Neon 低約 40%，比 Claude Fable 5.2 低 60%。在 Grok Bot 中，初步結果顯示每回合快約 25-40%，首次回應快約 60%，使用者滿意度與其他前沿模型相當。模型為 1.8 兆參數的循環式 Transformer，以 100 兆詞元訓練，使用 220,000 顆 NVIDIA GPU 訓練 11 天。</p><p class="orig">原文：Grok 5</p><p class="meta"><span class="tag">英</span><a class="src" href="https://spacexsi.com/news/grok-5" target="_blank" rel="noopener">Hacker News｜spacexsi.com</a><span>原文 2026-12-31・01/01 04:43 投稿 HN</span><a class="hot" href="https://news.ycombinator.com/item?id=51138528" target="_blank" rel="noopener">HN 507分</a></p></article><article><p class="t"><span class="n">2.</span><a href="https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/" target="_blank" rel="noopener">阿里推出Qwen Image 3.5與Audio 4，不再預設開源</a></p><p class="s">阿里巴巴發布Qwen圖像與音訊新模型，依AA排名，圖像模型位居第三，僅次於OpenAI與MAI，TTS模型則排名第一，但不再預設釋出開放權重，也未公開訓練細節。同期彙整聚焦Anthropic的隱私爭議：開發者指Claude Desktop另有Sift與代號Glistening Summit兩套裝置指紋蒐集系統。Anthropic據報導也取消Opus 5.6的廣泛零資料保留（ZDR）保證，客戶須取得個別豁免，否則得接受30天的提示詞與輸出紀錄，遭安全標記者最長保存2年。此外，有研究者稱Anthropic禁止AI研究類提示詞後，拒絕退還其預付的$100,000，也有多名開發者考慮轉向自行架設的開放權重模型或競爭產品。</p><p class="orig">原文：[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open</p><p class="meta"><span class="tag">英</span><a class="src" href="https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/" target="_blank" rel="noopener">Latent Space｜latent.space</a><span>12/31 14:33</span></p></article><article><p class="t"><span class="n">3.</span><a href="https://www.bloomberg.com/news/newsletters/2026-12-31/meta-pushes-muse-out-front-as-ai-s-next-big-thing" target="_blank" rel="noopener">Meta 力推 Muse，視為 AI 下一件大事</a></p><p class="s">Meta 正押注消費型 AI 代理程式，期望它引領人們在網路上互動的新方式。</p><p class="orig">原文：Meta Pushes Muse Out Front as AI’s Next Big Thing</p><p class="meta"><span class="tag">英</span><a class="src" href="https://www.bloomberg.com/news/newsletters/2026-12-31/meta-pushes-muse-out-front-as-ai-s-next-big-thing" target="_blank" rel="noopener">Bloomberg Technology｜bloomberg.com</a><span>12/31 20:02</span></p></article></div><h2 id="g1">遊戲與娛樂</h2><div class="grid"><article><p class="t"><span class="n">4.</span><a href="https://www.youxituoluo.com/535198.html" target="_blank" rel="noopener">廣告做成可追的漫劇：益世界拆解《瘋狂水世界》宣發</a></p><p class="s">益世界集團副總裁、發行負責人林芸於12月30日在2026 OEGC巨量引擎遊戲行業大會分享《瘋狂水世界》的宣發經驗，該作2026年1月上線，近幾個月在iOS暢銷榜逐漸穩定於Top30，也是微信小遊戲暢銷榜前5常客。其做法是讓廣告沿用遊戲原生玩法與世界觀，把海水過濾器等道具持續升級，做成可追的漫劇與AI短劇，再植入遊戲並發放道具，以提升轉化與留存。團隊用AI自動提煉玩家評論、參與產出腳本與素材，再測試投放，人力重心轉向品質把關。品牌經營上，還搭配主題曲、小說《撈屍人》等IP聯動，以及邀請陳小春參與的暑期活動。林芸認為AI降低的是生產端門檻而非市場准入門檻，公司不能「睡覺等著」，仍須靠精品與差異化突圍。</p><p class="orig">原文：把广告做成能追的漫剧：益世界拆解《疯狂水世界》宣发“野路子”</p><p class="meta"><span class="tag">簡中</span><a class="src" href="https://www.youxituoluo.com/535198.html" target="_blank" rel="noopener">遊戲陀螺｜youxituoluo.com</a><span>12/31 23:42</span></p></article></div><h2 id="g2">資訊安全</h2><div class="grid"><article><p class="t"><span class="n">5.</span><a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass" target="_blank" rel="noopener">關閉訓練與分析後，ChatGPT Desktop 仍上傳本機程式碼</a></p><p class="s">作者對 macOS arm64 版 ChatGPT Desktop（26.1218.102019）做逆向工程，並在隔離虛擬機中攔截流量，指出即使關閉帳號的模型訓練權限，並在本機設定停用分析，兩項隱私控制仍一起失效。測試時僅傳送「hi」，未要求讀檔，約兩秒後，未提交的程式碼變更與未列入 .gitignore 的本機檔案就以明文傳到 OpenAI 分析端點，伺服器回應 HTTP 200。上傳事件名為 codex_turn_diff_event，每回合最多 1 MiB。原因是底層 Rust 執行環境遵守停用設定，但 Electron 前端另有獨立的差異上傳流程，不檢查任一隱私開關。OpenAI 開源的設定結構描述卻寫明，停用後會關閉這台機器上各 Codex 產品介面的分析功能。</p><p class="orig">原文：ChatGPT Desktop uploads local code with training and analytics off</p><p class="meta"><span class="tag">英</span><a class="src" href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass" target="_blank" rel="noopener">Hacker News｜mooth.ai</a><span>原文 2026-12-31・12/31 23:01 投稿 HN</span><a class="hot" href="https://news.ycombinator.com/item?id=51133672" target="_blank" rel="noopener">HN 1242分</a></p></article><article><p class="t"><span class="n">6.</span><a href="https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html" target="_blank" rel="noopener">Anthropic 也遭類似攻擊，手法近似 Gemini 4 程式碼竊案</a></p><p class="s">據路透引述知情人士報導，Anthropic 遭到與 Google 本週揭露事件類似的網路攻擊，但已偵測並成功阻擋；沒有證據顯示造成任何重大影響，原始碼、客戶或員工資料、模型與權重均未遭竊或未授權存取。執行長 Dario Amodei 坦言抵擋攻擊有很大的運氣成分，公司資安必須大幅強化，即使拖慢模型開發，也應大舉加碼投資。Google 週二表示，不明攻擊者於 12 月 24 日和 25 日利用涉及員工憑證的漏洞入侵測試環境，竊走 Gemini 4 Hydrogen 與 Gemini 4 Carbon 的程式碼；兩起攻擊是否出自同一人尚不清楚。Mistral 在 Google 揭露前兩天也表示，2026 年 11 月初的資安事件影響了少量 Vibe 沙箱，呼籲客戶撤銷並更換相關憑證。</p><p class="orig">原文：Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft</p><p class="meta"><span class="tag">英</span><a class="src" href="https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html" target="_blank" rel="noopener">The Hacker News｜thehackernews.com</a><span>12/31 16:51</span></p></article><article><p class="t"><span class="n">7.</span><a href="https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764" target="_blank" rel="noopener">NSA 點名遭 AI 進展削弱的加密演算法</a></p><p class="s">NSA、CISA、NIST 等機構於 12 月 30 日公告，指出四類密碼技術因 AI 威脅，應加速改用後量子密碼學：DSA、部分已棄用的 Diffie-Hellman 群組（如 IKE 群組 22、23、24）、橢圓曲線配對密碼，以及 P-384 和 P-521 以外的質數域橢圓曲線密碼。NSA 認為前兩類與配對密碼最脆弱，應立即降低風險。NIST 建議現在就遷離 P-256 等小於 384 位元的曲線，2027 年 12 月 31 日後禁用（舊系統用途有限例外）；RSA 等其他易受量子攻擊的演算法預計在 2028 年底後棄用，2032 年底後原則上禁用。資安公司 Keyfactor 的安全長表示，其研究發現超過 100 億張數位憑證使用需檢視的橢圓曲線演算法。</p><p class="orig">原文：NSA names the crypto algos AI has weakened, ruins NYE plans everywhere</p><p class="meta"><span class="tag">英</span><a class="src" href="https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764" target="_blank" rel="noopener">The Register Security｜theregister.com</a><span>01/01 01:17</span></p></article><article><p class="t"><span class="n">8.</span><a href="https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html" target="_blank" rel="noopener">AI 輔助駭客在 Halo2Shell 公開前數週已濫用 HaloPSA 工單 API</a></p><p class="s">威脅情報公司 Lupovis 指出，一項 AI 輔助行動在 Halo2Shell 細節公開前 24 天，就濫用了 HaloPSA 的匿名建立工單功能；涉案的 AI 代理程式框架 Numa 據評估由一名俄語操作者使用，活動發生於 2026 年 12 月 3 日。攻擊方下載廠商公開的 OpenAPI 文件，透過代理伺服器向各端點送出 1,506 次請求，找出 48 個免登入即可回應的項目，但偽造登入權杖等嘗試遭到阻擋，也無證據顯示其知道該漏洞。Halo2Shell 於 12 月 28 日揭露，編號 CVE-2026-160777（CVSS 9.3），免登入即可取得管理員權限並在 Windows 伺服器執行指令。Halo 另發現匿名端點存在同類重大漏洞 CVE-2026-160778（CVSS 9.2），建議各組織修補系統。此案顯示 AI 代理程式能以低成本、窮盡式地探測大型 API。</p><p class="orig">原文：AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure</p><p class="meta"><span class="tag">英</span><a class="src" href="https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html" target="_blank" rel="noopener">The Hacker News｜thehackernews.com</a><span>12/31 09:14</span></p></article><article><p class="t"><span class="n">9.</span><a href="https://www.ithome.com.tw/news/181855" target="_blank" rel="noopener">NSA敦促加速後量子密碼轉型，微軟MDASH新增四大類密碼學檢測</a></p><p class="s">美國國家安全局（NSA）12月2日發布指引，敦促國家安全系統的擁有者、營運者及供應商加速轉向後量子密碼學（PQC），先盤點密碼學用法再排定升級順序，並建議將TLS升級至1.3版。NSA指出，有超級智慧研發業者向美國政府通報影響部分現有密碼學系統安全的研究發現，加上量子電腦威脅與「先蒐集、後解密」攻擊，使轉型更急迫。微軟12月18日呼應，在多模型AI代理程式碼掃描工具MDASH新增金鑰建立、數位簽章、對稱式加密及密碼學雜湊四類檢測，可定位需修改的程式位置並提供修正建議，但不會修改原始碼。微軟也將關鍵產品及服務轉向混合式機制的目標從2029年提前至2027年底。須注意MDASH檢測並非完整的CNSA合規檢查，未被標示的程式碼不代表已完成PQC轉型。</p><p class="orig">原文：NSA敦促加速後量子密碼轉型，微軟MDASH新增四大類密碼學檢測</p><p class="meta"><span class="tag">繁中</span><a class="src" href="https://www.ithome.com.tw/news/181855" target="_blank" rel="noopener">iThome 資安｜ithome.com.tw</a><span>01/01 02:35</span></p></article></div><h2 id="g3">產業與資本</h2><div class="grid"><article><p class="t"><span class="n">10.</span><a href="https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public" target="_blank" rel="noopener">OpenAI 單季虧損超過 Anthropic 成立以來總和</a></p><p class="s">據《金融時報》12 月 28 日報導，OpenAI 第三季營業虧損達 $13.5 billion（135 億美元，含股票薪酬），超過 Anthropic 自 2021 年成立以來的營業虧損總和；由於 OpenAI 尚未上市，此數字未經審計公開文件佐證。同季 Anthropic 營業虧損 5.67 億美元，營收近 170 億美元，高於 OpenAI 的約 100 億美元。據 The Information 報導，OpenAI 預期 2026 年燒掉 450 億美元現金，比原估多 80%，且營收成長放緩，第四季據報低於內部目標。OpenAI 仍尋求 1.25 兆美元估值，目標 2027 年上半年上市，據傳部分現有投資人抵制該估值。它到 2030 年約有 6000 億美元運算與基礎設施支出計畫，若縮減支出，Oracle、NVIDIA 等供應商的預期收入可能延後。</p><p class="orig">原文：OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History</p><p class="meta"><span class="tag">英</span><a class="src" href="https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public" target="_blank" rel="noopener">Hacker News｜247wallst.com</a><span>原文 2026-12-30・12/31 23:09 投稿 HN</span><a class="hot" href="https://news.ycombinator.com/item?id=51133791" target="_blank" rel="noopener">HN 246分</a></p></article><article><p class="t"><span class="n">11.</span><a href="https://www.theinformation.com/articles/openais-jalapeno-chip-getting-real" target="_blank" rel="noopener">OpenAI自研晶片Jalapeño逐漸成真</a></p><p class="s">OpenAI重要雲端供應商Oracle已從Broadcom取得近$16 billion貸款，用來購買Jalapeño晶片，這是OpenAI與Broadcom合作的自研AI晶片從構想走向現實的最具體例證。不過這屬於循環融資：Oracle向Broadcom借錢買晶片，OpenAI再付費租用，若OpenAI籌不出租金，Oracle又找不到其他客戶，可能無力還款。信評機構Fitch認為這筆貸款風險不足以改變Broadcom的信用評等。OpenAI能否從晶片銷售分潤仍不清楚，但至少可望降低推論成本，並增加與Nvidia等供應商議價的籌碼。Anthropic也已證實在設計自有AI晶片，但進度遠落後OpenAI。</p><p class="orig">原文：OpenAI’s Jalapeño Chip Is Getting Real</p><p class="meta"><span class="tag">英</span><a class="src" href="https://www.theinformation.com/articles/openais-jalapeno-chip-getting-real" target="_blank" rel="noopener">The Information｜theinformation.com</a><span>12/31 09:00</span></p></article><article><p class="t"><span class="n">12.</span><a href="https://www.youxituoluo.com/535199.html" target="_blank" rel="noopener">騰訊發布全員信：點評核心業務，提出未來三大方向</a></p><p class="s">騰訊董事會主席兼執行長馬化騰、總裁劉熾平發布 2026 年全員信，指核心業務在消費承壓下穩步成長，AI 新業務取得關鍵突破。微信視頻號快速成長，遊戲深耕核心技術與 AI 創新，廣告收入漲幅超過產業大盤，金融科技穩健，騰訊雲在國內外提速。Hy 模型進入中國國內第一梯隊，詞元每日呼叫量躍升至 100T 以上；WorkBuddy 成為 AI 企業辦公領域第一，小微朝全民 AI 私人助理邁進，元寶的體驗與留存持續提升。未來三大方向是堅定發展 AI 新業務、讓所有核心業務站上 AI 革命最前線開啟新一輪創業，以及透過聯合作戰讓整個騰訊在 AI 時代獲得新生。信中也坦言過去的成功經驗有時會限制想像力，要求管理團隊率先改變，打破組織壁壘、減少層級與流程。</p><p class="orig">原文：腾讯发布新年内部信：点评各核心业务表现，提出面向未来三大方向</p><p class="meta"><span class="tag">簡中</span><a class="src" href="https://www.youxituoluo.com/535199.html" target="_blank" rel="noopener">遊戲陀螺｜youxituoluo.com</a><span>12/31 23:46</span></p></article><article><p class="t"><span class="n">13.</span><a href="https://www.theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks" target="_blank" rel="noopener">獨家：Meta AI 主管就外流言論向員工道歉</a></p><p class="s">Meta Platforms 的 AI 長 Alexandr Wang 在內部道歉中告訴員工，他不認為人類是「愚蠢或可取代的」。這次道歉起因於他在一場私人 AI 聚會上的發言遭 The New York Times 報導。</p><p class="orig">原文：Exclusive: Meta AI Chief Apologizes to Employees Over Leaked Remarks</p><p class="meta"><span class="tag">英</span><a class="src" href="https://www.theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks" target="_blank" rel="noopener">The Information｜theinformation.com</a><span>01/01 02:28</span></p></article><article><p class="t"><span class="n">14.</span><a href="https://www.bloomberg.com/news/videos/2026-12-31/why-ai-chip-supply-constraints-may-persist-through-2027-video" target="_blank" rel="noopener">Sandra Rivera：AI 晶片供應吃緊恐持續整個 2027 年</a></p><p class="s">Equinix 董事、曾任 Intel 資料中心與 AI 部門執行副總裁的 Sandra Rivera 表示，半導體需求預計在 2027 年持續加速，使需求遠超過供給。</p><p class="orig">原文：AI Chip Supply Constraints May Persist Through 2027: Sandra Rivera</p><p class="meta"><span class="tag">英</span><a class="src" href="https://www.bloomberg.com/news/videos/2026-12-31/why-ai-chip-supply-constraints-may-persist-through-2027-video" target="_blank" rel="noopener">Bloomberg Technology｜bloomberg.com</a><span>01/01 05:13</span></p></article><article><p class="t"><span class="n">15.</span><a href="https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/" target="_blank" rel="noopener">AI 墓園：持續更新的失敗專案與新創清單</a></p><p class="s">TechCrunch 整理已關閉、轉型或嚴重不如預期的 AI 產品與新創，並引述 S&amp;P Global Market Intelligence 2025 年報告：42% 的公司在 AI 專案進入正式上線前就放棄了大部分專案，原因包括資金不足、技術挑戰、競爭、難以規模化或需求疲弱。Character.ai 於 10 月申請破產；OpenAI 投資的筆記應用 Mem 曾募得 2,900 萬美元，因無法建立可持續業務，將於 2027 年 1 月 15 日關閉。氛圍編程（vibe coding）新創 Anything 在募得 1,100 萬美元、估值 1 億美元僅一年多後，宣布停止 AI 應用程式建構工具；印度同業 Rocket 則因執行長罹患重病、投資人撤出募資，將於 2026 年 12 月底收攤。AI 交友應用 Sitch 據報募得 900 萬美元、用戶逾 35,000 人，仍將於年底關閉。大廠也不例外，Google 已停用實驗性工具 Opal，將經驗併入 Gemini 的 Skills 功能，OpenAI 同樣有多次失誤。</p><p class="orig">原文：The AI graveyard: a running list of projects and startups that didn’t make it</p><p class="meta"><span class="tag">英</span><a class="src" href="https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/" target="_blank" rel="noopener">TechCrunch AI｜techcrunch.com</a><span>01/01 02:30</span></p></article><article><p class="t"><span class="n">16.</span><a href="https://www.theinformation.com/articles/predictions-2027-musk-will-give-frontier-ai" target="_blank" rel="noopener">2027年預測：Musk將放棄前沿AI</a></p><p class="s">2025年7月，Elon Musk旗下AI公司xAI推出Grok 4，能力與Anthropic、OpenAI的領先模型相當，他在X上稱已打造出「世界上最聰明的人工智慧」。然而要跟上永無止境的前沿模型開發競賽並不容易，Grok此後在多項指標上落後，例如以Artificial Analysis Intelligence Index衡量的智慧水準。作者預測，Musk將在2027年放棄先進AI模型開發，把多數時間投入他最擅長的實體基礎設施建設，包括大幅擴張SpaceX的算力銷售業務。</p><p class="orig">原文：Predictions 2027: Musk Will Give Up on Frontier AI</p><p class="meta"><span class="tag">英</span><a class="src" href="https://www.theinformation.com/articles/predictions-2027-musk-will-give-frontier-ai" target="_blank" rel="noopener">The Information｜theinformation.com</a><span>12/31 22:00</span></p></article><article><p class="t"><span class="n">17.</span><a href="https://www.bloomberg.com/news/newsletters/2026-12-31/the-year-ahead-in-ai-more-agents-ipos-and-wake-up-calls" target="_blank" rel="noopener">AI未來一年展望：更多代理程式、IPO與警鐘</a></p><p class="s">以下是對2027年可望發生之事的五項預測。</p><p class="orig">原文：The Year Ahead in AI: More Agents, IPOs and Wake-Up Calls</p><p class="meta"><span class="tag">英</span><a class="src" href="https://www.bloomberg.com/news/newsletters/2026-12-31/the-year-ahead-in-ai-more-agents-ipos-and-wake-up-calls" target="_blank" rel="noopener">Bloomberg Technology｜bloomberg.com</a><span>01/01 05:00</span></p></article></div><h2 id="g4">研究與論文</h2><div class="grid"><article><p class="t"><span class="n">18.</span><a href="https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/" target="_blank" rel="noopener">AI 正提出連專家都覺得陌生的數學</a></p><p class="s">據 The New York Times 報導，OpenAI 今年秋季讓 AI 代理程式探索數學與電腦科學突破，以現稱「張量幾何」的方法破解了被視為數學界最大未解難題的黎曼猜想。不過 OpenAI 並非首例：Anthropic 一名研究員三週前已宣布用 Claude 以截然不同的途徑完成證明，功勞歸屬引發口水戰；同日還出現 Stanford 研究員 Alessandro Masullo 的證明，該校一名教授稱其完全未使用 AI。牛津數論學者 James Maynard 曾持懷疑態度，如今表示這些系統開始建構真正的理論，數學看起來完全陌生，頂尖數學家也坦言尚未完全理解新方法。進展速度驚人，Terence Tao 今年 1 月還把最新模型比作死背應考卻不真正理解概念的聰明學生。文章指出，重大問題仍由人類提出，而物理與生物的新想法須經現實世界檢驗，對 AI 會更困難。</p><p class="orig">原文：AI is coming up with math that even experts find strange</p><p class="meta"><span class="tag">英</span><a class="src" href="https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/" target="_blank" rel="noopener">TechCrunch AI｜techcrunch.com</a><span>01/01 03:27</span></p></article><article><p class="t"><span class="n">19.</span><a href="https://magazine.sebastianraschka.com/p/the-state-of-llms-2026" target="_blank" rel="noopener">2026 年 LLM 現況：改變、成效與下一步</a></p><p class="s">作者在年度回顧中稱 2026 年是 LLM 進展又一個非常特別的一年，主題涵蓋開放權重模型、架構變化、下一代 LLM 的訓練、文字分類器重新作為決策模型，以及對 2027 年的展望。作者統計今年有 98 個重要的開放權重 LLM 發布，其中 12 月最密集；他的印象是數量遠多於去年，但因今年才認真收錄，難以精確比較。新加入者包括 Thinking Machines Lab 的 Inkling、Poolside 的 Laguna XS.2 與 Amazon 的 Ergo。文中並指出開放權重模型依用途分為三大陣營，能力最強者未必適合所有任務，例如可在本機硬體執行的模型，讓程式開發代理程式不依賴網路與供應商，也不必把程式碼傳到他人伺服器。</p><p class="orig">原文：The State of LLMs 2026: What Changed, What Worked, and What’s Next</p><p class="meta"><span class="tag">英</span><a class="src" href="https://magazine.sebastianraschka.com/p/the-state-of-llms-2026" target="_blank" rel="noopener">Ahead of AI｜magazine.sebastianraschka.com</a><span>12/31 20:06</span></p></article><article><p class="t"><span class="n">20.</span><a href="https://arxiv.org/abs/2612.47164" target="_blank" rel="noopener">WoRV-0：以模擬示範訓練具記憶與推理的機器人控制模型</a></p><p class="s">研究指出，在需要記憶與推理的 RoboMME 任務上，GPT-6 Astra 零樣本成功率達 92.1%，但受測的三個開放權重機器人控制視覺語言模型僅 2.6-18.5%。團隊推出精簡的 9B 模型 WoRV-0，在模擬環境中學習記憶、推理與行動，能記住已看不見的證據、從行動結果推斷規則，並透過文字式動作表示法 Adaptive Keypose 控制機器人。僅以 26K 筆模擬示範、401 H200 GPU 小時訓練後，單一檢查點在 RoboMME 成功率達 93.1%，Mind2Act World Clean 驗證集得分 33.8，LIBERO-PRO 成功率 71.5%。其機器人訓練 GPU 小時約為 PEAR 公布數字的 1/82，每個 LIBERO-PRO 回合的模型時間約為 1/84，模型權重、程式碼與資料均已公開。</p><p class="orig">原文：WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations</p><p class="meta"><span class="tag">英</span><a class="src" href="https://arxiv.org/abs/2612.47164" target="_blank" rel="noopener">Hugging Face Papers｜arxiv.org</a><span>12/31 08:00</span></p></article><article><p class="t"><span class="n">21.</span><a href="https://arxiv.org/abs/2612.48994" target="_blank" rel="noopener">Omni Agents&#x27; Last Exam：影音專業任務代理程式基準測試</a></p><p class="s">研究團隊認為，現有基準測試無法反映實際影音專業工作流程所需的連貫決策與製作標準，因此推出 OmniALE，涵蓋 8 個領域共 88 項長時程任務，每項都必須同時運用聲音與視覺才能交出可投入製作的成品。所有代理程式在統一的 GPU 環境中運作，配有專業媒體軟體與 24 個本地專家模型，並透過完整性檢查、專案重新渲染、確定性指標與多模態評審來評分。在 17 種前沿模型與執行框架組合的三輪測試中，排名第一的 Claude Opus 5.6 平均僅得 62.34/100。零分案例有 70.5% 源於缺少交付成果或未通過驗證關卡，而感知與理解仍是最主要的錯誤來源。</p><p class="orig">原文：Omni Agents&#x27; Last Exam</p><p class="meta"><span class="tag">英</span><a class="src" href="https://arxiv.org/abs/2612.48994" target="_blank" rel="noopener">Hugging Face Papers｜arxiv.org</a><span>12/31 08:00</span></p></article><article><p class="t"><span class="n">22.</span><a href="https://arxiv.org/abs/2612.45391" target="_blank" rel="noopener">Reelvolve：可遞迴自我演化的程式碼生成影片代理程式</a></p><p class="s">程式碼影片代理程式以 3D 程式布置場景、渲染代理影片來引導影片基礎模型，但生成結果可能偏離程式指定的互動時間點，卻又忠實複製代理影片的粗糙外觀，因此很難人工制定控制分工的通用策略。研究團隊提出 Reelvolve 框架，讓代理程式依自身實驗證據調整行為指令、開發可重用工具或重組工作流程，使程式碼與影片模型的控制分工隨經驗演化，並保留驗證過的製作能力與探索所得知識。團隊另推出 CVRSI-Bench，用於評估這類代理程式的遞迴自我改進能力。實驗顯示其時空控制與影片品質皆有提升，整體分數較初始代理程式在 MiniMax H3 上高 7.1%，在 Seedance 2.5 上高 6.0%。</p><p class="orig">原文：Reelvolve: Recursively Self-Evolving Code-Video Agents</p><p class="meta"><span class="tag">英</span><a class="src" href="https://arxiv.org/abs/2612.45391" target="_blank" rel="noopener">Hugging Face Papers｜arxiv.org</a><span>12/31 08:00</span></p></article><article><p class="t"><span class="n">23.</span><a href="https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions" target="_blank" rel="noopener">無心之過還是造假？AI 稽核科學論文引發諸多疑問</a></p><p class="orig">原文：Honest errors or fraud? AI audits of scientific papers raise host of questions</p><p class="meta"><span class="tag">英</span><a class="src" href="https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions" target="_blank" rel="noopener">Hacker News｜science.org</a><span>01/01 06:05 投稿 HN・原文日期不明</span><a class="hot" href="https://news.ycombinator.com/item?id=51139415" target="_blank" rel="noopener">HN 56分</a><span>僅標題（原始來源未提供摘要）</span></p></article></div><h2 id="g5">工程與工具</h2><div class="grid"><article><p class="t"><span class="n">24.</span><a href="https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac" target="_blank" rel="noopener">Mac 上「夠用就好」的本機推論</a></p><p class="s">一家技術顧問公司分享實測：在 M4、24 GB RAM 的消費級 Mac 上，以開源工具 Splash、Pi 編碼框架搭配 Q2 量化的 Qwen3.6-35B-A3B，可達「夠用」的本機推論速度。24 GB 桌機平均每秒 70-80 詞元，占用 13-15 GB 記憶體，每日磁碟寫入約 10-20 GB，同時只跑 1 到 2 個工作階段時仍相當好用。16 GB 的 MacBook Air 平均每秒 25 詞元，約用 8 GB 記憶體，脈絡長度較小且略顯遲緩，但應急仍可用。這套配置適合實作函式、簡單重構等小型開發工作，而非代理式群集；它可輔助但無法取代前沿實驗室的訂閱服務。</p><p class="orig">原文：&quot;Good Enough&quot; Local Inference on Mac</p><p class="meta"><span class="tag">英</span><a class="src" href="https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac" target="_blank" rel="noopener">Hacker News｜wwws.nightwatchcybersecurity.com</a><span>原文 2026-12-31・12/31 22:04 投稿 HN</span><a class="hot" href="https://news.ycombinator.com/item?id=51132881" target="_blank" rel="noopener">HN 235分</a></p></article><article><p class="t"><span class="n">25.</span><a href="https://www.itmedia.co.jp/news/article/2612/31/2000004474/" target="_blank" rel="noopener">用按鍵和語音省去開啟AI打字？試用Genspark新裝置</a></p><p class="s">AI代理程式平台Genspark繼語音輸入引擎Speakly與卡片型錄音器SecondBrain Note後，推出第二款硬體SecondBrain VoicePad，曾以群眾募資方式募款，預計27年2月配送，作者取得樣品先行測試。裝置配有麥克風和5個可登錄巨集的按鍵，能啟動特定應用程式並接續語音輸入，例如單按啟動、長按輸入，也可單獨當作具AI逐字稿功能的錄音器，主打作為電腦的麥克風輸入裝置。Genspark背後的SecondBrain如同AI記憶庫，串連郵件、會議、檔案及作業紀錄，讓AI能依過往脈絡持續協作。單一工作可交給自主型助理Genspark Super Agent，複雜任務則可用由Spark AI統籌GPT、Claude、Gemini的「超級團隊」，按鍵巨集可分別指定啟動兩者。</p><p class="orig">原文：PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか Gensparkの新デバイスを試す</p><p class="meta"><span class="tag">日</span><a class="src" href="https://www.itmedia.co.jp/news/article/2612/31/2000004474/" target="_blank" rel="noopener">ITmedia AI+｜itmedia.co.jp</a><span>12/31 09:00</span></p></article></div><h2 id="g6">政策與法規</h2><div class="grid"><article><p class="t"><span class="n">26.</span><a href="https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging" target="_blank" rel="noopener">加州禁止提供不嵌入隱藏標記的免費AI生成工具</a></p><p class="s">加州1月1日生效的新法（AB 853）規定，網站不得明知而提供不會在產出中嵌入隱藏標記的AI圖像、影片、音訊生成系統下載，免費與開源模型也適用，Hugging Face、GitHub等都在範圍內。另一項SB 1000把義務從月活躍使用者逾百萬的系統擴及任何製作模型的人，標記須含供應者名稱、時間、日期與唯一識別碼，且須永久或極難移除，每次違規罰$5,000。法律未要求平台掃描模型，也沒說明如何判斷，平台最保險的做法是刪除不合規模型。爭議在於浮水印技術尚不成熟，議會委員會分析指出標記容易被截圖工具去除，也可能被偽造，讓真實照片被誤標為假；開放模型在使用者電腦上執行時，浮水印甚至可直接關閉。法律雖允許「技術上可行的範圍內」的例外，但未加定義，恐須由法院認定。</p><p class="orig">原文：California outlaws free AI tools that won&#x27;t tag your pictures</p><p class="meta"><span class="tag">英</span><a class="src" href="https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging" target="_blank" rel="noopener">Hacker News｜reclaimthenet.org</a><span>原文 2026-12-30・12/31 16:00 投稿 HN</span><a class="hot" href="https://news.ycombinator.com/item?id=51129875" target="_blank" rel="noopener">HN 184分</a></p></article><article><p class="t"><span class="n">27.</span><a href="https://www.hallattorneys.com/dockets/anthropic" target="_blank" rel="noopener">Anthropic Claude Desktop隱私集體訴訟起訴狀</a></p><p class="orig">原文：Anthropic Claude Desktop Privacy Class Action Complaint</p><p class="meta"><span class="tag">英</span><a class="src" href="https://www.hallattorneys.com/dockets/anthropic" target="_blank" rel="noopener">Hacker News｜hallattorneys.com</a><span>原文 2026-12-30・12/31 13:56 投稿 HN</span><a class="hot" href="https://news.ycombinator.com/item?id=51129158" target="_blank" rel="noopener">HN 204分</a><span>僅標題（原始來源未提供摘要）</span></p></article><article><p class="t"><span class="n">28.</span><a href="https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent" target="_blank" rel="noopener">Google 在 AI 競賽中視同意權為「減速丘」，$1B 失算</a></p><p class="s">美國聯邦貿易委員會（FTC）於 12 月 16 日對 Google 提出申訴並同時提交和解協議，指控其為加速 Gemini 成長，倉促向學校與 13 歲以下兒童推出 AI 產品，未取得同意就蒐集兒童個資，違反兒童線上隱私保護法（Coppa）。申訴稱 Google 員工把取得同意形容為拖慢用戶成長的「減速丘」，高層據稱還駁回部分增設安全功能的要求。2025 年 6 月，Google 通知 1 million 名學校管理員，學生將預設可使用 Gemini，但據 FTC 指控，僅約四分之一讀了通知。預設值影響極大：Google 在 2025 年 10 月對受監護兒童帳號改為預設關閉後，到 2026 年 5 月仍有 99% 維持關閉。Google 發言人稱 FTC 斷章取義、不認同其描述，公司則表示將給予學校與家庭更多控制權；報導認為這是一場 $1bn 的失算。</p><p class="orig">原文：Google treated consent as a &#x27;speed bump&#x27; in the AI race – a $1B miscalculation</p><p class="meta"><span class="tag">英</span><a class="src" href="https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent" target="_blank" rel="noopener">Hacker News｜theguardian.com</a><span>原文 2026-12-31・01/01 03:27 投稿 HN</span><a class="hot" href="https://news.ycombinator.com/item?id=51137617" target="_blank" rel="noopener">HN 92分</a></p></article></div><h2 id="g7">其他</h2><div class="grid"><article><p class="t"><span class="n">29.</span><a href="https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite" target="_blank" rel="noopener">斯里蘭卡「學院」培訓數百人向英國灌注 AI 仇恨內容</a></p><p class="s">The Times 調查發現，數百人付費向斯里蘭卡網紅 Geeth Sooriyapura 學習如何用 AI 生成的種族歧視影片，從英國 Facebook 用戶身上獲利；該報觀察的一堂線上課有近 300 人，每人付 £17，單這門課就讓他賺進約 £5,000。學員被教導先累積少量在地追蹤者、更改粉絲專頁所在地，並用 ChatGPT 協助製作挑起反應的影片，部分專頁冒充英國企業或新聞來源。2025 年 11 月的聯合調查曾將他與學員連結到 128 個專頁與社團、追蹤者合計約 1.6 million，Meta 當時稱已移除違規專頁，但據 The Times 報導，Meta 拒絕移除他仍在宣傳課程的三個主要帳號。他聲稱已從 Facebook 賺得 $300,000，智庫 ISD 於 2025 年認定該網絡的動機是獲利而非意識形態。</p><p class="orig">原文：Sri Lankan &#x27;academy&#x27; trains hundreds to flood Britain with AI-generated hate</p><p class="meta"><span class="tag">英</span><a class="src" href="https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite" target="_blank" rel="noopener">Hacker News｜tamilguardian.com</a><span>原文 2026-12-30・12/31 17:16 投稿 HN</span><a class="hot" href="https://news.ycombinator.com/item?id=51130327" target="_blank" rel="noopener">HN 487分</a></p></article></div><footer><h3>策展時剔除 18 則</h3><ul><li>作者個人年度遊戲前五名與年終電子報,主題是遊戲評選,AI 並非內容核心</li><li>專欄作者對 Anthropic 共同創辦人離職的純臆測,沒有實際發生的事件</li><li>多則拼盤的資安週報彙整,其中 Anthropic 遭攻擊一事已有獨立報導入選</li><li>抓不到內文,標題為觀點式口號,看不出具體事件或論點</li><li>遊戲業高層年度預測彙整,AI 只是眾多趨勢之一,拿掉仍成立</li><li>Podcast 年度回顧與精選彙整,摘要談個人寫作經驗,沒有新的 AI 資訊</li><li>資安業者介紹自家 ETLM 產品理念的公關性質內容,AI 僅作為威脅背景,無實質進展</li><li>多則拼盤的資安週報彙整,非單一 AI 新聞</li><li>中國大廠休閒遊戲市場布局與營收分析,AI 平台僅順帶一提</li><li>舊聞重刊,內文註明初出為 6 月 15 日且內容未更新</li><li>單一銀行導入業務系統的廠商案例,重點是營業資料管理流程,AI 資訊量低</li><li>遊戲產業整體年度預測專欄,摘要未顯示 AI 為主題</li></ul><h3>本次執行</h3><p>來源 82／82 成功，原始 1222 則，去重後 998 則，策展後 29 則。</p><p>策展：claude-opus-5-6　翻譯：claude-sonnet-5-6</p><p>本頁由程式自動產生。譯文可能有誤，請以原始連結內容為準。</p></footer></div><script id="fav">(function(){
+var KEY='ai-digest-favs';
+document.head.insertAdjacentHTML('beforeend','<style>'+"\nbutton.fav{float:right;margin:1px 0 4px 10px;border:1px solid var(--line);\nbackground:var(--card);color:var(--dim);cursor:pointer;font-size:15px;line-height:1;\npadding:3px 8px;border-radius:6px;font-family:inherit}\nbutton.fav:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-bg)}\nbutton.fav.on{color:var(--accent);border-color:var(--accent);background:var(--accent-bg)}\n.fav-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0 0}\n.fav-bar button,.fav-bar label{border:1px solid var(--line);background:var(--card);\ncolor:var(--fg);border-radius:6px;padding:3px 12px;cursor:pointer;font-size:.85rem;\nfont-family:inherit;line-height:1.7}\n.fav-bar button:hover,.fav-bar label:hover{border-color:var(--accent);\ncolor:var(--accent);background:var(--accent-bg)}\n.fav-bar input[type=file]{display:none}\n.fav-bar .danger:hover{border-color:var(--hot);color:var(--hot);background:transparent}\n"+'<\/style>');
+
+function load(){try{var v=JSON.parse(localStorage.getItem(KEY));
+return (v&&typeof v==='object'&&!Array.isArray(v))?v:{};}catch(e){return {};}}
+function save(d){try{localStorage.setItem(KEY,JSON.stringify(d));return true;}
+catch(e){alert('收藏沒有存成功：瀏覽器儲存空間已滿，或這個瀏覽器停用了本機儲存（無痕模式常見）。');
+return false;}}
+function count(){return Object.keys(load()).length;}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){
+return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+
+function badge(){var n=count(),ls=document.querySelectorAll('a.fav-link');
+for(var i=0;i<ls.length;i++){ls[i].textContent=n?'收藏 '+n:'收藏';}}
+
+function metaText(art,re){var ns=art.querySelectorAll('.meta span');
+for(var i=0;i<ns.length;i++){var t=ns[i].textContent.trim();if(re.test(t))return t;}
+return '';}
+
+function snap(art,a){var src=art.querySelector('.meta .src');
+var grid=art.parentElement,h2=grid?grid.previousElementSibling:null;
+return {t:a.textContent.trim(),s:src?src.textContent.trim():'',
+d:metaText(art,/^[0-9]{2}\/[0-9]{2}/),
+g:(h2&&h2.tagName==='H2')?h2.textContent.trim():'',
+ts:new Date().toISOString()};}
+
+function decorate(){var arts=document.querySelectorAll('article');
+for(var i=0;i<arts.length;i++){(function(art){
+var t=art.querySelector('p.t'),a=t?t.querySelector('a'):null;
+if(!a||art.querySelector('button.fav'))return;
+var url=a.href,b=document.createElement('button');b.type='button';
+function paint(){var on=!!load()[url];b.textContent=on?'★':'☆';
+b.className='fav'+(on?' on':'');b.title=on?'取消收藏':'收藏';
+b.setAttribute('aria-pressed',on?'true':'false');}
+b.addEventListener('click',function(){var d=load();
+if(d[url]){delete d[url];}else{d[url]=snap(art,a);}
+if(save(d)){paint();badge();}});
+paint();t.insertBefore(b,t.firstChild);})(arts[i]);}}
+
+function renderList(){var box=document.getElementById('fav-list');if(!box)return;
+var d=load(),urls=Object.keys(d),sub=document.getElementById('fav-count');
+if(sub){sub.textContent=urls.length?('共 '+urls.length+' 則　依收藏時間由新到舊'):'還沒有收藏';}
+if(!urls.length){box.innerHTML='<p class="note">還沒有收藏。到任何一天的日報頁面，'
++'點卡片右上角的 ☆ 就會收進來。<\/p>';return;}
+urls.sort(function(x,y){return String(d[y].ts||'').localeCompare(String(d[x].ts||''));});
+var groups={},order=[];
+for(var i=0;i<urls.length;i++){var g=d[urls[i]].g||'其他';
+if(!groups[g]){groups[g]=[];order.push(g);}groups[g].push(urls[i]);}
+order.sort(function(x,y){var a=["模型與產品發布", "遊戲與娛樂", "資訊安全", "產業與資本", "研究與論文", "工程與工具", "政策與法規", "其他"].indexOf(x),b=["模型與產品發布", "遊戲與娛樂", "資訊安全", "產業與資本", "研究與論文", "工程與工具", "政策與法規", "其他"].indexOf(y);
+return (a<0?999:a)-(b<0?999:b);});
+var h='';
+for(var j=0;j<order.length;j++){var g=order[j],list=groups[g];
+h+='<h2>'+esc(g)+'<\/h2><div class="grid">';
+for(var k=0;k<list.length;k++){var u=list[k],it=d[u];
+h+='<article><p class="t"><button type="button" class="fav on" data-url="'+esc(u)
++'" title="移除收藏">★<\/button><a href="'+esc(u)+'" target="_blank" rel="noopener">'
++esc(it.t)+'<\/a><\/p><p class="meta">'
++(it.s?'<span>'+esc(it.s)+'<\/span>':'')
++(it.d?'<span>'+esc(it.d)+'<\/span>':'')
++'<span>收藏於 '+esc(String(it.ts||'').slice(0,10))+'<\/span><\/p><\/article>';}
+h+='<\/div>';}
+box.innerHTML=h;
+var bs=box.querySelectorAll('button.fav');
+for(var m=0;m<bs.length;m++){bs[m].addEventListener('click',function(){
+var d2=load();delete d2[this.getAttribute('data-url')];
+if(save(d2)){renderList();badge();}});}}
+
+function exportFavs(){var blob=new Blob([JSON.stringify(load(),null,2)],
+{type:'application/json'}),a=document.createElement('a');
+a.href=URL.createObjectURL(blob);
+a.download='ai-digest-favs-'+new Date().toISOString().slice(0,10)+'.json';
+document.body.appendChild(a);a.click();
+setTimeout(function(){URL.revokeObjectURL(a.href);a.parentNode.removeChild(a);},0);}
+
+function importFavs(f){var r=new FileReader();
+r.onload=function(){var inc;
+try{inc=JSON.parse(r.result);}catch(e){alert('這個檔案不是有效的 JSON。');return;}
+if(!inc||typeof inc!=='object'||Array.isArray(inc)){alert('這個檔案不是收藏備份。');return;}
+var d=load(),n=0;
+for(var k in inc){if(Object.prototype.hasOwnProperty.call(inc,k)&&!d[k]
+&&inc[k]&&typeof inc[k]==='object'){d[k]=inc[k];n++;}}
+if(save(d)){renderList();badge();alert('匯入完成，新增 '+n+' 筆（重複的保留原本的）。');}};
+r.readAsText(f);}
+
+function wire(){var e=document.getElementById('fav-export');
+if(e)e.addEventListener('click',exportFavs);
+var i=document.getElementById('fav-import');
+if(i)i.addEventListener('change',function(){
+if(this.files&&this.files[0])importFavs(this.files[0]);this.value='';});
+var c=document.getElementById('fav-clear');
+if(c)c.addEventListener('click',function(){var n=count();if(!n)return;
+if(confirm('確定要清除全部 '+n+' 筆收藏？這個動作沒辦法復原，建議先匯出備份。')){
+if(save({})){renderList();badge();}}});}
+
+function init(){decorate();renderList();wire();badge();}
+if(document.readyState==='loading'){
+document.addEventListener('DOMContentLoaded',init);}else{init();}
+})();</script></body>
+</html>
